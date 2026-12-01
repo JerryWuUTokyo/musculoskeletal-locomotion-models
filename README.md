@@ -4,20 +4,22 @@
 
 | 模型 | 直接来源 | 运行接口 | 验证范围 |
 |---|---|---|---|
-| [MFG V11 左右对称版](models/mfg-v11-symmetric/README.md) | MFG 课题组 exo_terrain | MuJoCo。裸人体 80 路肌肉兴奋＋26 路上身位置控制，双踝设备另加 2 路 | CPU 镜像动力学、平地冻结策略、短时 CUDA 对照。慢转和深屈髋的限制见模型说明 |
+| [mfg-v11.01](models/mfg-v11.01/README.md) | MFG 课题组 exo_terrain | MuJoCo 独立人体，80 路肌肉兴奋＋26 路上身位置控制 | 与两个原生 OpenSim 模型的肌力和力臂对照、CPU 接口与动力学检查。适用姿态见条目说明 |
 
 ### 从第一个模型开始
 
 从仓库根目录执行。推荐使用独立 Python 环境。第一条命令仅用 Python 标准库，从固定上游提交下载并校验所需输入。
 
 ```bash
-python3 models/mfg-v11-symmetric/prepare.py --fetch
+python3 models/mfg-v11.01/prepare.py --fetch
 python3 -m pip install "mujoco==3.12.0" numpy
-python3 models/mfg-v11-symmetric/validation/smoke.py
-python3 models/mfg-v11-symmetric/load_model.py --viewer
+python3 models/mfg-v11.01/validation/smoke.py
+python3 models/mfg-v11.01/load_model.py --viewer
 ```
 
 ### 新模型放在哪里
+
+MFG 系列沿用 `mfg-v11.01`、`mfg-v11.02`、`mfg-v11.03` 的顺序编号。每次发布使用与条目同名的 Git 标签，后续版本仍可按标签取回。其他来源的模型使用各自的名称与版本序列。
 
 每个可独立选择的模型放在 `models/<model-id>/`。例如，将 MyoLeg 的某个膝关节坐标改为独立自由度时，可以使用 `models/myolegs-independent-knee-rotation/`；待模型实现和验证后再加入上表。人体与同一人体的设备场景可以放在同一条目，用清单中的 `variants` 区分。
 

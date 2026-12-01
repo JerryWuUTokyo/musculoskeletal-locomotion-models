@@ -1,0 +1,100 @@
+{
+  "original_sha256": "155cd3c496170bfddb9487dac6005bffde04afb7f013b7130ee664196dbb7100",
+  "mujoco": "3.12.0",
+  "fit_clips": [
+    "Walk_Slow_002",
+    "Walk_Comfortable_005",
+    "Walk_Fast_001",
+    "Run_Comfortable_004",
+    "Run_Fast_011"
+  ],
+  "heldout_clips": [
+    "Walk_Slow_004",
+    "Walk_Comfortable_024",
+    "Walk_Fast_023",
+    "Run_Comfortable_099",
+    "Run_Fast_035"
+  ],
+  "poses_per_group": 160,
+  "gates": {
+    "path_rms_m": 0.0003,
+    "any_arm_rms_m_rad": 0.0015,
+    "any_arm_max_abs_m_rad": 0.005,
+    "force_rms_N": 4
+  },
+  "reference": "Matched poses of the original MFG with cylinder, using its gait velocities and activation 0.35. Selection uses only the fit group. These are rejected candidates, not released geometry.",
+  "candidates": {
+    "off_axis_sphere": {
+      "pelvis_center_m": [
+        -0.12048967659041908,
+        -0.034397451340309484,
+        0.06710911934626135
+      ],
+      "radius_m": 0.015334630954199032,
+      "seed": 62901,
+      "heldout": {
+        "n": 160,
+        "units_and_column_order": [
+          "path_length_m",
+          "hip_flexion_arm_m_per_rad",
+          "hip_adduction_arm_m_per_rad",
+          "hip_rotation_arm_m_per_rad",
+          "signed_force_N_at_0.35"
+        ],
+        "rms": [
+          0.000348165191272689,
+          0.0021079691083107414,
+          0.0014617580487785796,
+          0.0004938586866553474,
+          1.3852316559487083
+        ],
+        "max_abs": [
+          0.0016829171473546345,
+          0.008752851331215047,
+          0.0062252116914834135,
+          0.0009419823379279886,
+          6.595776458931823
+        ]
+      },
+      "passed": false
+    },
+    "two_fixed_guides": {
+      "pelvis_site_m": [
+        -0.11927715442370435,
+        -0.046290295714974464,
+        0.08749686923591561
+      ],
+      "femur_site_m": [
+        -0.04502741537299833,
+        -0.030807472104765015,
+        0.0296047014241286
+      ],
+      "seed": 43291,
+      "heldout": {
+        "n": 160,
+        "units_and_column_order": [
+          "path_length_m",
+          "hip_flexion_arm_m_per_rad",
+          "hip_adduction_arm_m_per_rad",
+          "hip_rotation_arm_m_per_rad",
+          "signed_force_N_at_0.35"
+        ],
+        "rms": [
+          0.0002856142414695744,
+          0.0016296149151196705,
+          0.0013809061719672294,
+          0.0009690166441475942,
+          1.4231876778346582
+        ],
+        "max_abs": [
+          0.0009002838827895099,
+          0.006367291501196165,
+          0.005043200458164532,
+          0.002066350810476845,
+          3.933521376200133
+        ]
+      },
+      "passed": false
+    }
+  }
+}

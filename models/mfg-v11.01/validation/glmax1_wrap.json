@@ -1,0 +1,408 @@
+{
+  "model_xml_sha256": "db2578ad9053d99542e5de8a36d13dba990c76ca26c77fce7ee9a83408a24e0f",
+  "mujoco_version": "3.12.0",
+  "number_of_controls": 106,
+  "hip_coordinate_order": [
+    "hip_flexion",
+    "hip_adduction",
+    "hip_rotation"
+  ],
+  "state": {
+    "activation": 0.35,
+    "velocity": "all zero",
+    "fresh_MjData_per_pose": true
+  },
+  "guard_m": 0.003,
+  "guard_basis": "The predecessor local scan found a maximum flagged ray distance of 1.715 mm. 3 mm is an empirical warning for this sphere geometry.",
+  "cases": {
+    "neutral": {
+      "hip_angles_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hip_angles_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sides": {
+        "r": {
+          "P2_world_m": [
+            -0.12570000000000003,
+            -0.07790000000000001,
+            0.9258
+          ],
+          "C_world_m": [
+            -0.06669129889119561,
+            -0.07861315214005801,
+            0.8630497947343722
+          ],
+          "P3_world_m": [
+            -0.10067600000000002,
+            -0.10746000000000001,
+            0.8389099999999999
+          ],
+          "axial_projection_m": -0.005456733714955243,
+          "transverse_distance_to_line_m": 0.050398951257849676,
+          "distance_to_antipodal_ray_m": 0.05069349298210803,
+          "on_opposite_side_of_center": false,
+          "in_3mm_guard": false,
+          "sphere_radius_m": 0.04,
+          "P3_clearance_from_surface_m": 0.010693492982108026,
+          "actuator_length_m": 0.19145414010214318,
+          "actuator_force_N": -452.02005933108217,
+          "dlength_dq_m_per_rad": [
+            0.04912918982539796,
+            0.01745409751477909,
+            0.02174047862180455
+          ],
+          "single_muscle_torque_Nm": [
+            -22.207379299764384,
+            -7.889602194200938,
+            -9.827132436514216
+          ],
+          "delivered_all_actuators_torque_Nm": [
+            -98.93988203739482,
+            25.91008445707679,
+            -39.30702521659334
+          ]
+        },
+        "l": {
+          "P2_world_m": [
+            -0.12570000000000003,
+            0.07790000000000001,
+            0.9258
+          ],
+          "C_world_m": [
+            -0.06669129889119561,
+            0.07861315214005801,
+            0.8630497947343722
+          ],
+          "P3_world_m": [
+            -0.10067600000000002,
+            0.10746000000000001,
+            0.8389099999999999
+          ],
+          "axial_projection_m": -0.005456733714955243,
+          "transverse_distance_to_line_m": 0.050398951257849676,
+          "distance_to_antipodal_ray_m": 0.05069349298210803,
+          "on_opposite_side_of_center": false,
+          "in_3mm_guard": false,
+          "sphere_radius_m": 0.04,
+          "P3_clearance_from_surface_m": 0.010693492982108026,
+          "actuator_length_m": 0.19145414010214318,
+          "actuator_force_N": -452.02005933108217,
+          "dlength_dq_m_per_rad": [
+            0.049129189825397976,
+            0.01745409751477909,
+            0.02174047862180452
+          ],
+          "single_muscle_torque_Nm": [
+            -22.20737929976439,
+            -7.889602194200938,
+            -9.827132436514203
+          ],
+          "delivered_all_actuators_torque_Nm": [
+            -98.93988203739482,
+            25.91008445707679,
+            -39.30702521659331
+          ]
+        }
+      }
+    },
+    "deep_minus": {
+      "hip_angles_rad": [
+        1.5449614384640047,
+        0.20179570410544173,
+        -0.4368813730957602
+      ],
+      "hip_angles_deg": [
+        88.51976993444812,
+        11.56204216911259,
+        -25.031458826267333
+      ],
+      "sides": {
+        "r": {
+          "P2_world_m": [
+            -0.12570000000000003,
+            -0.07790000000000001,
+            0.9258
+          ],
+          "C_world_m": [
+            -0.06669129889119561,
+            -0.07861315214005801,
+            0.8630497947343722
+          ],
+          "P3_world_m": [
+            -0.02399893531749802,
+            -0.07912911314724339,
+            0.8176503907225052
+          ],
+          "axial_projection_m": 0.0623218260956679,
+          "transverse_distance_to_line_m": 6.134793286246546e-08,
+          "distance_to_antipodal_ray_m": 6.134793286246546e-08,
+          "on_opposite_side_of_center": true,
+          "in_3mm_guard": true,
+          "sphere_radius_m": 0.04,
+          "P3_clearance_from_surface_m": 0.02232182609569809,
+          "actuator_length_m": 0.26759609949713087,
+          "actuator_force_N": -1395.562423493736,
+          "dlength_dq_m_per_rad": [
+            0.04963741914869058,
+            0.0016862746488395305,
+            0.010047513304871879
+          ],
+          "single_muscle_torque_Nm": [
+            -69.27211696312101,
+            -2.353301535610544,
+            -14.021932017832556
+          ],
+          "delivered_all_actuators_torque_Nm": [
+            -183.96993465027202,
+            91.60964513429862,
+            27.452904460906417
+          ]
+        },
+        "l": {
+          "P2_world_m": [
+            -0.12570000000000003,
+            0.07790000000000001,
+            0.9258
+          ],
+          "C_world_m": [
+            -0.06669129889119561,
+            0.07861315214005801,
+            0.8630497947343722
+          ],
+          "P3_world_m": [
+            -0.02399893531749802,
+            0.07912911314724339,
+            0.8176503907225052
+          ],
+          "axial_projection_m": 0.0623218260956679,
+          "transverse_distance_to_line_m": 6.134793286246546e-08,
+          "distance_to_antipodal_ray_m": 6.134793286246546e-08,
+          "on_opposite_side_of_center": true,
+          "in_3mm_guard": true,
+          "sphere_radius_m": 0.04,
+          "P3_clearance_from_surface_m": 0.02232182609569809,
+          "actuator_length_m": 0.26759609949713087,
+          "actuator_force_N": -1395.562423493736,
+          "dlength_dq_m_per_rad": [
+            0.04963741914869058,
+            0.0016862746488395305,
+            0.010047513304871879
+          ],
+          "single_muscle_torque_Nm": [
+            -69.27211696312101,
+            -2.353301535610544,
+            -14.021932017832556
+          ],
+          "delivered_all_actuators_torque_Nm": [
+            -183.96993465027205,
+            91.60964513429866,
+            27.452904460906424
+          ]
+        }
+      }
+    },
+    "deep_center": {
+      "hip_angles_rad": [
+        1.5449624384640046,
+        0.20179570410544173,
+        -0.4368813730957602
+      ],
+      "hip_angles_deg": [
+        88.51982723022762,
+        11.56204216911259,
+        -25.031458826267333
+      ],
+      "sides": {
+        "r": {
+          "P2_world_m": [
+            -0.12570000000000003,
+            -0.07790000000000001,
+            0.9258
+          ],
+          "C_world_m": [
+            -0.06669129889119561,
+            -0.07861315214005801,
+            0.8630497947343722
+          ],
+          "P3_world_m": [
+            -0.0239988814579049,
+            -0.07912911314724339,
+            0.8176504229995969
+          ],
+          "axial_projection_m": 0.062321839478401087,
+          "transverse_distance_to_line_m": 3.2972761032889336e-17,
+          "distance_to_antipodal_ray_m": 3.2972761032889336e-17,
+          "on_opposite_side_of_center": true,
+          "in_3mm_guard": true,
+          "sphere_radius_m": 0.04,
+          "P3_clearance_from_surface_m": 0.022321839478401086,
+          "actuator_length_m": 0.26759614913454616,
+          "actuator_force_N": -1395.5637277854996,
+          "dlength_dq_m_per_rad": [
+            -0.02866846935762879,
+            0.0031489909539452535,
+            -0.012164494402959556
+          ],
+          "single_muscle_torque_Nm": [
+            40.0086759666368,
+            -4.3946175544506545,
+            16.976327155620083
+          ],
+          "delivered_all_actuators_torque_Nm": [
+            -74.68906499838758,
+            89.56841062141267,
+            58.45117843100494
+          ]
+        },
+        "l": {
+          "P2_world_m": [
+            -0.12570000000000003,
+            0.07790000000000001,
+            0.9258
+          ],
+          "C_world_m": [
+            -0.06669129889119561,
+            0.07861315214005801,
+            0.8630497947343722
+          ],
+          "P3_world_m": [
+            -0.0239988814579049,
+            0.07912911314724339,
+            0.8176504229995969
+          ],
+          "axial_projection_m": 0.062321839478401087,
+          "transverse_distance_to_line_m": 3.2972761032889336e-17,
+          "distance_to_antipodal_ray_m": 3.2972761032889336e-17,
+          "on_opposite_side_of_center": true,
+          "in_3mm_guard": true,
+          "sphere_radius_m": 0.04,
+          "P3_clearance_from_surface_m": 0.022321839478401086,
+          "actuator_length_m": 0.26759614913454616,
+          "actuator_force_N": -1395.5637277854996,
+          "dlength_dq_m_per_rad": [
+            0.013196846424482066,
+            -0.020685763725895843,
+            0.03528027083406085
+          ],
+          "single_muscle_torque_Nm": [
+            -18.417040191162933,
+            28.86830153740127,
+            -49.235866282464
+          ],
+          "delivered_all_actuators_torque_Nm": [
+            -133.11478115618726,
+            122.83132971326455,
+            -7.761015007079117
+          ]
+        }
+      }
+    },
+    "deep_plus": {
+      "hip_angles_rad": [
+        1.5449634384640045,
+        0.20179570410544173,
+        -0.4368813730957602
+      ],
+      "hip_angles_deg": [
+        88.51988452600713,
+        11.56204216911259,
+        -25.031458826267333
+      ],
+      "sides": {
+        "r": {
+          "P2_world_m": [
+            -0.12570000000000003,
+            -0.07790000000000001,
+            0.9258
+          ],
+          "C_world_m": [
+            -0.06669129889119561,
+            -0.07861315214005801,
+            0.8630497947343722
+          ],
+          "P3_world_m": [
+            -0.02399882759834405,
+            -0.07912911314724339,
+            0.8176504552767423
+          ],
+          "axial_projection_m": 0.06232185286107303,
+          "transverse_distance_to_line_m": 6.134794621761411e-08,
+          "distance_to_antipodal_ray_m": 6.134794621761411e-08,
+          "on_opposite_side_of_center": true,
+          "in_3mm_guard": true,
+          "sphere_radius_m": 0.04,
+          "P3_clearance_from_surface_m": 0.022321852861103206,
+          "actuator_length_m": 0.267596120022118,
+          "actuator_force_N": -1395.5629628160623,
+          "dlength_dq_m_per_rad": [
+            -0.02911242368052808,
+            -9.660813570909081e-05,
+            -0.007269808902675201
+          ],
+          "single_muscle_torque_Nm": [
+            40.62822024635426,
+            0.134822736102315,
+            10.14547605132399
+          ],
+          "delivered_all_actuators_torque_Nm": [
+            -74.06944399643483,
+            94.0979324179593,
+            51.620342123306216
+          ]
+        },
+        "l": {
+          "P2_world_m": [
+            -0.12570000000000003,
+            0.07790000000000001,
+            0.9258
+          ],
+          "C_world_m": [
+            -0.06669129889119561,
+            0.07861315214005801,
+            0.8630497947343722
+          ],
+          "P3_world_m": [
+            -0.02399882759834405,
+            0.07912911314724339,
+            0.8176504552767423
+          ],
+          "axial_projection_m": 0.06232185286107303,
+          "transverse_distance_to_line_m": 6.134794621761411e-08,
+          "distance_to_antipodal_ray_m": 6.134794621761411e-08,
+          "on_opposite_side_of_center": true,
+          "in_3mm_guard": true,
+          "sphere_radius_m": 0.04,
+          "P3_clearance_from_surface_m": 0.022321852861103206,
+          "actuator_length_m": 0.267596120022118,
+          "actuator_force_N": -1395.5629628160623,
+          "dlength_dq_m_per_rad": [
+            -0.02911242368052808,
+            -9.660813570909081e-05,
+            -0.007269808902675201
+          ],
+          "single_muscle_torque_Nm": [
+            40.62822024635426,
+            0.134822736102315,
+            10.14547605132399
+          ],
+          "delivered_all_actuators_torque_Nm": [
+            -74.06944399643484,
+            94.09793241795934,
+            51.62034212330623
+          ]
+        }
+      }
+    }
+  },
+  "epsilon_rad": 1e-06,
+  "deep_plus_minus_glmax1_flex_torque_difference_Nm": {
+    "r": 109.90033720947527,
+    "l": 109.90033720947527
+  }
+}

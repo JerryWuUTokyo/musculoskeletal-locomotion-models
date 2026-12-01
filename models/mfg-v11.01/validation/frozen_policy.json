@@ -1,0 +1,224 @@
+{
+  "models": {
+    "prior_symmetric": {
+      "xml": "MFG_Raj2015_V11_symmetric.xml",
+      "sha256": "8e7e76e8a5b012c34ea89703366273f5dd2a2086339be8862fad70edb4a3b9dd"
+    },
+    "mfg-v11.01": {
+      "xml": "mfg-v11.01.xml",
+      "sha256": "db2578ad9053d99542e5de8a36d13dba990c76ca26c77fce7ee9a83408a24e0f"
+    }
+  },
+  "mujoco": "3.12.0",
+  "torch": "2.11.0+cu130",
+  "seed": 180503,
+  "reference_start_frame": 221,
+  "unassisted": true,
+  "reset": "Identical six-coordinate patella projection for both models",
+  "adapter": "Full 120-slot bare-human workstation MJCF, 80 excitations and 26 reference-driven upper servos; 14 lower servo gains and biases zero. No ankle devices, no externally applied hip assistance.",
+  "local_evaluation_sha256": "b39f5e5eb017930062b1828eb4bcb9230ab106791db4946c19e412d36619cbc7",
+  "tasks": {
+    "walk": {
+      "reference": "Walk_Comfortable_024",
+      "reference_sha256": "051b9fbdb370386c5a7cd66c9656c86b316c611d0d759326f005f8147dcb5ae4",
+      "policy": "u150_fixed_grid_covered_pre_review.pt",
+      "policy_sha256": "4af341500820890b2c85f7b5c7e7a53660369a490c25e44ca06a58d08ca8e07a",
+      "clock_sha256": "8c623849f2c6eca97c90fcf27bfe41ca020b687384d5f99f3e17ce82c9750a31",
+      "archive_sha256": "dab579d515a896249401d0fc68fd55df92eda98f7a8196f3bda70fda7ff1b591",
+      "episodes": {
+        "prior_symmetric": {
+          "observation_shape": [
+            1,
+            2,
+            207
+          ],
+          "completed_horizon": true,
+          "max_time_s": 18.0,
+          "seconds": 18.0,
+          "termination": [
+            "horizon"
+          ],
+          "physics_steps": 18000,
+          "control_steps": 900,
+          "cycle_counts_R_L": [
+            16,
+            16
+          ],
+          "control_dt_s": 0.02,
+          "physics_dt_s": 0.001,
+          "pelvis_xy_rmse_m": 0.31228137776190384,
+          "hip_knee_ankle_rmse_deg": [
+            7.154065780404936,
+            7.402331703174114,
+            9.790443078352427
+          ],
+          "solver_warnings": 0,
+          "peak_muscle_tension_N": {
+            "name": "soleus_r",
+            "abs": 4593.398607994783
+          },
+          "peak_lower_joint_drive_Nm": {
+            "name": "knee_angle_r",
+            "abs": 177.866585643286
+          },
+          "peak_upper_servo_raw_Nm": {
+            "name": "lumbar_extension",
+            "abs": 79.70411125205482
+          }
+        },
+        "mfg-v11.01": {
+          "observation_shape": [
+            1,
+            2,
+            207
+          ],
+          "completed_horizon": true,
+          "max_time_s": 18.0,
+          "seconds": 18.0,
+          "termination": [
+            "horizon"
+          ],
+          "physics_steps": 18000,
+          "control_steps": 900,
+          "cycle_counts_R_L": [
+            16,
+            16
+          ],
+          "control_dt_s": 0.02,
+          "physics_dt_s": 0.001,
+          "pelvis_xy_rmse_m": 0.30531972666296703,
+          "hip_knee_ankle_rmse_deg": [
+            7.234947616401552,
+            7.002079297336108,
+            9.810755720012507
+          ],
+          "solver_warnings": 0,
+          "peak_muscle_tension_N": {
+            "name": "soleus_r",
+            "abs": 4556.842619217226
+          },
+          "peak_lower_joint_drive_Nm": {
+            "name": "knee_angle_r",
+            "abs": 170.43042675862665
+          },
+          "peak_upper_servo_raw_Nm": {
+            "name": "lumbar_extension",
+            "abs": 78.01026525009382
+          }
+        }
+      },
+      "max_initial_abs_differences": {
+        "qpos": 0.0,
+        "qvel": 0.0,
+        "activation": 0.0,
+        "control": 0.0
+      },
+      "common_control_steps": 900,
+      "common_pelvis_xy_rmse_m": {
+        "prior_symmetric": 0.31228137776190384,
+        "mfg-v11.01": 0.30531972666296703
+      }
+    },
+    "run": {
+      "reference": "Run_Comfortable_099",
+      "reference_sha256": "587913b8759236b5777fac7b8fb12f6b5139b7964a35027a889b5eb445fd613e",
+      "policy": "candidate.pt",
+      "policy_sha256": "a06003dc6e89e440857545f53fb2a6d1f10073f7953f166fe53b0f2f7f78a439",
+      "clock_sha256": "310d815b1829fc61dc30881d9b5c192ecd100036a4e0b9e8350b187b46ab627d",
+      "archive_sha256": "d4d7784528f1327b1323ec1e711ea5ce292a24baef4204c8b9e52c0e22ec2073",
+      "episodes": {
+        "prior_symmetric": {
+          "observation_shape": [
+            1,
+            2,
+            207
+          ],
+          "completed_horizon": true,
+          "max_time_s": 15.0,
+          "seconds": 15.0,
+          "termination": [
+            "horizon"
+          ],
+          "physics_steps": 15000,
+          "control_steps": 750,
+          "cycle_counts_R_L": [
+            18,
+            19
+          ],
+          "control_dt_s": 0.02,
+          "physics_dt_s": 0.001,
+          "pelvis_xy_rmse_m": 0.22646573699738867,
+          "hip_knee_ankle_rmse_deg": [
+            5.665499489219029,
+            5.491706757981046,
+            11.535748120163545
+          ],
+          "solver_warnings": 0,
+          "peak_muscle_tension_N": {
+            "name": "soleus_r",
+            "abs": 4961.739042796118
+          },
+          "peak_lower_joint_drive_Nm": {
+            "name": "knee_angle_r",
+            "abs": 250.0
+          },
+          "peak_upper_servo_raw_Nm": {
+            "name": "lumbar_bending",
+            "abs": 124.33427896754074
+          }
+        },
+        "mfg-v11.01": {
+          "observation_shape": [
+            1,
+            2,
+            207
+          ],
+          "completed_horizon": true,
+          "max_time_s": 15.0,
+          "seconds": 15.0,
+          "termination": [
+            "horizon"
+          ],
+          "physics_steps": 15000,
+          "control_steps": 750,
+          "cycle_counts_R_L": [
+            18,
+            19
+          ],
+          "control_dt_s": 0.02,
+          "physics_dt_s": 0.001,
+          "pelvis_xy_rmse_m": 0.23867234426949255,
+          "hip_knee_ankle_rmse_deg": [
+            6.031856827252579,
+            6.071664150875822,
+            12.104285628784075
+          ],
+          "solver_warnings": 0,
+          "peak_muscle_tension_N": {
+            "name": "soleus_l",
+            "abs": 4831.76471359475
+          },
+          "peak_lower_joint_drive_Nm": {
+            "name": "knee_angle_r",
+            "abs": 250.0
+          },
+          "peak_upper_servo_raw_Nm": {
+            "name": "lumbar_bending",
+            "abs": 183.2198666422901
+          }
+        }
+      },
+      "max_initial_abs_differences": {
+        "qpos": 0.0,
+        "qvel": 0.0,
+        "activation": 0.0,
+        "control": 0.0
+      },
+      "common_control_steps": 750,
+      "common_pelvis_xy_rmse_m": {
+        "prior_symmetric": 0.22646573699738867,
+        "mfg-v11.01": 0.23867234426949255
+      }
+    }
+  }
+}

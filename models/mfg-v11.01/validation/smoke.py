@@ -1,4 +1,4 @@
-"""Check the prepared symmetric human and ankle-device scenes with CPU MuJoCo."""
+"""Check the released mfg-v11.01 human with CPU MuJoCo."""
 import argparse
 import hashlib
 import json
@@ -40,10 +40,14 @@ def check_scene(xml, expected, human):
     joint_eq_rows[eq_rows] = model.eq_type[data.efc_id[eq_rows]] == mj.mjtEq.mjEQ_JOINT
     assert np.count_nonzero(joint_eq_rows) == 6
     np.testing.assert_allclose(data.efc_pos[joint_eq_rows], 0.0, atol=1e-12, rtol=0)
-    if not expected["device_motors"]:
-        np.testing.assert_allclose(mj.mj_getTotalmass(model), human["mass_kg"], atol=1e-4, rtol=0)
-        np.testing.assert_allclose(data.subtree_com[0], human["neutral_center_of_mass_world_m"],
-                                   atol=1e-7, rtol=0)
+    np.testing.assert_allclose(mj.mj_getTotalmass(model), human["mass_kg"], atol=1e-4, rtol=0)
+    np.testing.assert_allclose(data.subtree_com[0], human["neutral_center_of_mass_world_m"],
+                               atol=1e-7, rtol=0)
+    assert model.nmesh == expected["inline_meshes"]
+    used_meshes = model.geom_dataid[model.geom_type == mj.mjtGeom.mjGEOM_MESH]
+    np.testing.assert_array_equal(np.unique(used_meshes), np.arange(model.nmesh))
+    assert b"shanksleeve" not in model.names and b"exo_" not in model.names
+    assert model.nu == upper_end and model.ntendon == muscle_end
 
     data.ctrl[:muscle_end] = 0.05
     data.ctrl[upper] = data.qpos[model.jnt_qposadr[model.actuator_trnid[upper, 0]]]
@@ -61,7 +65,7 @@ def main():
     validation_dir = Path(__file__).resolve().parent
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("model_dir", nargs="?", type=Path, default=validation_dir.parent / "build",
-                        help="Directory containing both symmetric XMLs and their assets")
+                        help="Directory containing the prepared human MJCF and mesh include")
     args = parser.parse_args()
     summary = json.loads((validation_dir / "summary.json").read_text(encoding="utf-8"))
     print(f"CPU MuJoCo {mj.__version__}")

@@ -1,4 +1,4 @@
-"""Load the prepared symmetric MFG model in the evaluated muscle-control mode."""
+"""Load the mfg-v11.01 human in muscle-control mode."""
 import argparse
 from pathlib import Path
 
@@ -50,12 +50,10 @@ def load_scene(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model-dir", type=Path, default=Path(__file__).resolve().parent / "build",
-                        help="Directory containing the prepared models and assets")
-    parser.add_argument("--device", action="store_true", help="Load the bilateral ankle device scene")
+                        help="Directory containing the prepared human model and meshes")
     parser.add_argument("--viewer", action="store_true", help="Open the interactive MuJoCo viewer")
     args = parser.parse_args()
-    filename = ("MFG_Raj2015_V11_randomterrainexo_symmetric.xml" if args.device
-                else "MFG_Raj2015_V11_symmetric.xml")
+    filename = "mfg-v11.01.xml"
     model, data = load_scene(args.model_dir / filename)
     print(f"{filename}: nq={model.nq}, nv={model.nv}, nu={model.nu}, na={model.na}")
     if args.viewer:

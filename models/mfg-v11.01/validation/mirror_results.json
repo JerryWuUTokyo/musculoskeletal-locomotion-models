@@ -1,0 +1,1388 @@
+{
+  "mujoco": "3.12.0",
+  "solver": "as compiled",
+  "steps_per_case": 20,
+  "xml_sha256": "db2578ad9053d99542e5de8a36d13dba990c76ca26c77fce7ee9a83408a24e0f",
+  "tolerances": {
+    "flight": {
+      "root_m": [
+        1e-08,
+        0
+      ],
+      "root_rad": [
+        1e-08,
+        0
+      ],
+      "joint_m": [
+        1e-08,
+        0
+      ],
+      "joint_rad": [
+        1e-07,
+        0
+      ],
+      "speed_m_s": [
+        1e-06,
+        1e-06
+      ],
+      "speed_rad_s": [
+        1e-05,
+        1e-06
+      ],
+      "accel_m_s2": [
+        0.0002,
+        1e-06
+      ],
+      "accel_rad_s2": [
+        0.002,
+        1e-06
+      ],
+      "activation": [
+        1e-11,
+        1e-09
+      ],
+      "foot_force_N": [
+        0.05,
+        0.0001
+      ],
+      "foot_impulse_Ns": [
+        0.0001,
+        0.0001
+      ]
+    },
+    "contact": {
+      "root_m": [
+        2e-06,
+        0
+      ],
+      "root_rad": [
+        2e-05,
+        0
+      ],
+      "joint_m": [
+        2e-06,
+        0
+      ],
+      "joint_rad": [
+        5e-05,
+        0
+      ],
+      "speed_m_s": [
+        0.0002,
+        0.0002
+      ],
+      "speed_rad_s": [
+        0.002,
+        0.0002
+      ],
+      "accel_m_s2": [
+        0.3,
+        0.002
+      ],
+      "accel_rad_s2": [
+        3.0,
+        0.002
+      ],
+      "activation": [
+        1e-11,
+        1e-09
+      ],
+      "foot_force_N": [
+        0.75,
+        0.002
+      ],
+      "foot_impulse_Ns": [
+        0.005,
+        0.002
+      ]
+    }
+  },
+  "cases": [
+    {
+      "case": "flight",
+      "seed": 2354,
+      "initial_contact": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "first_contact_tick": [
+        [],
+        []
+      ],
+      "coverage": true,
+      "roundtrip": {
+        "pose": 3.3558745741928406e-16,
+        "velocity": 2.220446049250313e-16,
+        "control": 0.0,
+        "activation": 0.0,
+        "generalized_force": 0.0,
+        "wrench": 7.105427357601002e-15,
+        "integrated_tangent": 1.1316993474494506e-16
+      },
+      "one_step_abs": {
+        "foot_force_N": 0.0,
+        "root_m": 0.0,
+        "root_rad": 1.1145513959121702e-16,
+        "joint_m": 1.2836953722228372e-16,
+        "joint_rad": 1.4051260155412137e-15,
+        "speed_m_s": 1.3067324999838092e-13,
+        "speed_rad_s": 1.4038215034872792e-12,
+        "accel_m_s2": 1.318767317570746e-11,
+        "accel_rad_s2": 1.4506440493278205e-10,
+        "activation": 0.0
+      },
+      "peaks": {
+        "foot_force_N": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "root_m": {
+          "max_abs": 2.220446049250313e-16,
+          "max_ratio": 2.220446049250313e-08,
+          "step": 3,
+          "component": 2,
+          "predicted": 0.0,
+          "observed": -2.220446049250313e-16
+        },
+        "root_rad": {
+          "max_abs": 4.489416094328129e-16,
+          "max_ratio": 4.489416094328129e-08,
+          "step": 2,
+          "component": 0,
+          "predicted": 0.0,
+          "observed": 4.489416094328129e-16
+        },
+        "joint_m": {
+          "max_abs": 8.638922910364499e-16,
+          "max_ratio": 8.638922910364499e-08,
+          "step": 18,
+          "component": 2,
+          "predicted": 0.0,
+          "observed": 8.638922910364499e-16
+        },
+        "joint_rad": {
+          "max_abs": 1.285213255264317e-14,
+          "max_ratio": 1.285213255264317e-07,
+          "step": 20,
+          "component": 7,
+          "predicted": 0.0,
+          "observed": -1.285213255264317e-14
+        },
+        "speed_m_s": {
+          "max_abs": 1.3067324999838092e-13,
+          "max_ratio": 1.24727935129955e-07,
+          "step": 1,
+          "component": 5,
+          "predicted": 0.04766626547785924,
+          "observed": 0.04766626547798991
+        },
+        "speed_rad_s": {
+          "max_abs": 1.4038215034872792e-12,
+          "max_ratio": 1.3700905638956615e-07,
+          "step": 1,
+          "component": 10,
+          "predicted": 0.24619496316877457,
+          "observed": 0.24619496316737075
+        },
+        "accel_m_s2": {
+          "max_abs": 1.318767317570746e-11,
+          "max_ratio": 5.720609998992058e-08,
+          "step": 1,
+          "component": 5,
+          "predicted": 30.529142487095953,
+          "observed": 30.529142487082765
+        },
+        "accel_rad_s2": {
+          "max_abs": 1.4506440493278205e-10,
+          "max_ratio": 6.506104047053652e-08,
+          "step": 3,
+          "component": 10,
+          "predicted": 212.62920518737587,
+          "observed": 212.62920518751983
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "foot_impulse_Ns": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "flight",
+      "seed": 2015,
+      "initial_contact": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "first_contact_tick": [
+        [],
+        []
+      ],
+      "coverage": true,
+      "roundtrip": {
+        "pose": 3.3558745741928406e-16,
+        "velocity": 2.220446049250313e-16,
+        "control": 0.0,
+        "activation": 0.0,
+        "generalized_force": 0.0,
+        "wrench": 7.105427357601002e-15,
+        "integrated_tangent": 1.551583845779546e-17
+      },
+      "one_step_abs": {
+        "foot_force_N": 0.0,
+        "root_m": 2.220446049250313e-16,
+        "root_rad": 1.554006304468971e-17,
+        "joint_m": 7.28583859910259e-17,
+        "joint_rad": 4.85722573273506e-16,
+        "speed_m_s": 7.249756350802272e-14,
+        "speed_rad_s": 4.867217739956686e-13,
+        "accel_m_s2": 6.679101716144942e-12,
+        "accel_rad_s2": 4.405364961712621e-11,
+        "activation": 0.0
+      },
+      "peaks": {
+        "foot_force_N": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "root_m": {
+          "max_abs": 2.220446049250313e-16,
+          "max_ratio": 2.220446049250313e-08,
+          "step": 1,
+          "component": 2,
+          "predicted": 0.0,
+          "observed": -2.220446049250313e-16
+        },
+        "root_rad": {
+          "max_abs": 5.621039445146054e-16,
+          "max_ratio": 5.621039445146054e-08,
+          "step": 18,
+          "component": 0,
+          "predicted": 0.0,
+          "observed": 5.621039445146054e-16
+        },
+        "joint_m": {
+          "max_abs": 3.469446951953614e-16,
+          "max_ratio": 3.469446951953614e-08,
+          "step": 13,
+          "component": 0,
+          "predicted": 0.0,
+          "observed": -3.469446951953614e-16
+        },
+        "joint_rad": {
+          "max_abs": 4.9404924595819466e-15,
+          "max_ratio": 4.9404924595819466e-08,
+          "step": 18,
+          "component": 15,
+          "predicted": 0.0,
+          "observed": -4.9404924595819466e-15
+        },
+        "speed_m_s": {
+          "max_abs": 7.249756350802272e-14,
+          "max_ratio": 6.984428958710333e-08,
+          "step": 1,
+          "component": 3,
+          "predicted": 0.03798841589777335,
+          "observed": 0.037988415897700856
+        },
+        "speed_rad_s": {
+          "max_abs": 5.774269951075439e-13,
+          "max_ratio": 5.358169169857274e-08,
+          "step": 3,
+          "component": 18,
+          "predicted": 0.7765726837423614,
+          "observed": 0.776572683741784
+        },
+        "accel_m_s2": {
+          "max_abs": 6.814104835939361e-12,
+          "max_ratio": 2.985381775486573e-08,
+          "step": 2,
+          "component": 3,
+          "predicted": 28.249026368781905,
+          "observed": 28.24902636878872
+        },
+        "accel_rad_s2": {
+          "max_abs": 9.367795428261161e-11,
+          "max_ratio": 2.7798332330497802e-08,
+          "step": 5,
+          "component": 18,
+          "predicted": 127.15517488365073,
+          "observed": 127.15517488370986
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "foot_impulse_Ns": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "right_stance",
+      "seed": 2354,
+      "initial_contact": [
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "first_contact_tick": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "coverage": true,
+      "roundtrip": {
+        "pose": 3.3558745741928406e-16,
+        "velocity": 2.220446049250313e-16,
+        "control": 0.0,
+        "activation": 0.0,
+        "generalized_force": 0.0,
+        "wrench": 7.105427357601002e-15,
+        "integrated_tangent": 1.1316993474494506e-16
+      },
+      "one_step_abs": {
+        "foot_force_N": 9.094947017729282e-13,
+        "root_m": 0.0,
+        "root_rad": 1.1145513959121702e-16,
+        "joint_m": 0.0,
+        "joint_rad": 1.3877787807814457e-17,
+        "speed_m_s": 1.758142242902494e-15,
+        "speed_rad_s": 1.354472090042691e-14,
+        "accel_m_s2": 4.796163466380676e-13,
+        "accel_rad_s2": 4.729372449219227e-11,
+        "activation": 0.0
+      },
+      "peaks": {
+        "foot_force_N": {
+          "max_abs": 7.675637903048482e-12,
+          "max_ratio": 9.984680409456408e-12,
+          "step": 4,
+          "component": 3,
+          "predicted": 9.37073538072129,
+          "observed": 9.370735380713615
+        },
+        "root_m": {
+          "max_abs": 1.3877787807814457e-17,
+          "max_ratio": 6.938893903907228e-12,
+          "step": 15,
+          "component": 1,
+          "predicted": 0.0,
+          "observed": -1.3877787807814457e-17
+        },
+        "root_rad": {
+          "max_abs": 2.256007713771627e-16,
+          "max_ratio": 1.1280038568858135e-11,
+          "step": 18,
+          "component": 0,
+          "predicted": 0.0,
+          "observed": 2.256007713771627e-16
+        },
+        "joint_m": {
+          "max_abs": 6.245004513516506e-17,
+          "max_ratio": 3.122502256758253e-11,
+          "step": 13,
+          "component": 3,
+          "predicted": 0.0,
+          "observed": 6.245004513516506e-17
+        },
+        "joint_rad": {
+          "max_abs": 1.7763568394002505e-15,
+          "max_ratio": 3.552713678800501e-11,
+          "step": 20,
+          "component": 15,
+          "predicted": 0.0,
+          "observed": 1.7763568394002505e-15
+        },
+        "speed_m_s": {
+          "max_abs": 1.802724636235098e-14,
+          "max_ratio": 8.134491466056112e-11,
+          "step": 4,
+          "component": 3,
+          "predicted": 0.10807457587087056,
+          "observed": 0.10807457587088859
+        },
+        "speed_rad_s": {
+          "max_abs": 2.0727863869751673e-13,
+          "max_ratio": 9.801023691269223e-11,
+          "step": 9,
+          "component": 18,
+          "predicted": 0.5743361727692283,
+          "observed": 0.5743361727694356
+        },
+        "accel_m_s2": {
+          "max_abs": 1.8971491044794675e-12,
+          "max_ratio": 5.533167375779604e-12,
+          "step": 4,
+          "component": 3,
+          "predicted": 21.434277660195125,
+          "observed": 21.434277660193228
+        },
+        "accel_rad_s2": {
+          "max_abs": 4.729372449219227e-11,
+          "max_ratio": 6.937376374305929e-12,
+          "step": 9,
+          "component": 18,
+          "predicted": 46.066123213877354,
+          "observed": 46.0661232138559
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "foot_impulse_Ns": {
+          "max_abs": 6.217248937900877e-14,
+          "max_ratio": 2.8983545772733127e-12,
+          "step": 20,
+          "component": 3,
+          "predicted": 0.28670959291202375,
+          "observed": 0.2867095929120076
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "right_stance",
+      "seed": 2015,
+      "initial_contact": [
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "first_contact_tick": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "coverage": true,
+      "roundtrip": {
+        "pose": 3.3558745741928406e-16,
+        "velocity": 2.220446049250313e-16,
+        "control": 0.0,
+        "activation": 0.0,
+        "generalized_force": 0.0,
+        "wrench": 7.105427357601002e-15,
+        "integrated_tangent": 1.551583845779546e-17
+      },
+      "one_step_abs": {
+        "foot_force_N": 3.524291969370097e-12,
+        "root_m": 0.0,
+        "root_rad": 1.1316993474494506e-16,
+        "joint_m": 3.469446951953614e-18,
+        "joint_rad": 1.3877787807814457e-17,
+        "speed_m_s": 2.185751579730777e-16,
+        "speed_rad_s": 1.687538997430238e-14,
+        "accel_m_s2": 9.272582701669307e-13,
+        "accel_rad_s2": 2.779643182293512e-11,
+        "activation": 0.0
+      },
+      "peaks": {
+        "foot_force_N": {
+          "max_abs": 8.29913915367797e-12,
+          "max_ratio": 5.514384733413133e-12,
+          "step": 19,
+          "component": 5,
+          "predicted": 377.49910505801904,
+          "observed": 377.49910505801074
+        },
+        "root_m": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "root_rad": {
+          "max_abs": 2.2506156902894123e-16,
+          "max_ratio": 1.125307845144706e-11,
+          "step": 12,
+          "component": 0,
+          "predicted": 0.0,
+          "observed": 2.2506156902894123e-16
+        },
+        "joint_m": {
+          "max_abs": 1.3877787807814457e-17,
+          "max_ratio": 6.938893903907228e-12,
+          "step": 9,
+          "component": 3,
+          "predicted": 0.0,
+          "observed": -1.3877787807814457e-17
+        },
+        "joint_rad": {
+          "max_abs": 6.38378239159465e-16,
+          "max_ratio": 1.27675647831893e-11,
+          "step": 20,
+          "component": 14,
+          "predicted": 0.0,
+          "observed": 6.38378239159465e-16
+        },
+        "speed_m_s": {
+          "max_abs": 3.2118405157710583e-15,
+          "max_ratio": 1.5999555201568042e-11,
+          "step": 5,
+          "component": 5,
+          "predicted": 0.0037280647202870575,
+          "observed": 0.0037280647202838457
+        },
+        "speed_rad_s": {
+          "max_abs": 5.5067062021407764e-14,
+          "max_ratio": 1.7744767248502967e-11,
+          "step": 10,
+          "component": 10,
+          "predicted": 1.8875819403365717,
+          "observed": 1.8875819403365295
+        },
+        "accel_m_s2": {
+          "max_abs": 9.272582701669307e-13,
+          "max_ratio": 2.684590698765534e-12,
+          "step": 1,
+          "component": 2,
+          "predicted": 22.700119722778524,
+          "observed": 22.700119722777597
+        },
+        "accel_rad_s2": {
+          "max_abs": 5.638867150992155e-11,
+          "max_ratio": 7.883267085737052e-12,
+          "step": 1,
+          "component": 19,
+          "predicted": -263.0020346022736,
+          "observed": -263.0020346022458
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "foot_impulse_Ns": {
+          "max_abs": 5.684341886080802e-14,
+          "max_ratio": 2.3692315478054124e-12,
+          "step": 20,
+          "component": 5,
+          "predicted": 9.49617211611531,
+          "observed": 9.496172116115254
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "left_stance",
+      "seed": 2354,
+      "initial_contact": [
+        [
+          false,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "first_contact_tick": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "coverage": true,
+      "roundtrip": {
+        "pose": 3.3558745741928406e-16,
+        "velocity": 2.220446049250313e-16,
+        "control": 0.0,
+        "activation": 0.0,
+        "generalized_force": 0.0,
+        "wrench": 7.105427357601002e-15,
+        "integrated_tangent": 1.1316993474494506e-16
+      },
+      "one_step_abs": {
+        "foot_force_N": 1.8189894035458565e-12,
+        "root_m": 0.0,
+        "root_rad": 1.1338329002935544e-16,
+        "joint_m": 0.0,
+        "joint_rad": 1.3877787807814457e-17,
+        "speed_m_s": 4.488596994089988e-16,
+        "speed_rad_s": 9.901801600875615e-15,
+        "accel_m_s2": 2.220446049250313e-13,
+        "accel_rad_s2": 5.002220859751105e-11,
+        "activation": 0.0
+      },
+      "peaks": {
+        "foot_force_N": {
+          "max_abs": 9.777068044058979e-12,
+          "max_ratio": 6.690381138237264e-12,
+          "step": 20,
+          "component": 5,
+          "predicted": 313.19949605121644,
+          "observed": 313.19949605120723
+        },
+        "root_m": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "root_rad": {
+          "max_abs": 4.460923718420619e-16,
+          "max_ratio": 2.230461859210309e-11,
+          "step": 4,
+          "component": 0,
+          "predicted": 0.0,
+          "observed": 4.460923718420619e-16
+        },
+        "joint_m": {
+          "max_abs": 2.42861286636753e-16,
+          "max_ratio": 1.214306433183765e-10,
+          "step": 20,
+          "component": 2,
+          "predicted": 0.0,
+          "observed": -2.42861286636753e-16
+        },
+        "joint_rad": {
+          "max_abs": 8.881784197001252e-16,
+          "max_ratio": 1.7763568394002505e-11,
+          "step": 20,
+          "component": 7,
+          "predicted": 0.0,
+          "observed": 8.881784197001252e-16
+        },
+        "speed_m_s": {
+          "max_abs": 2.7144952952085077e-14,
+          "max_ratio": 1.1217597642353897e-10,
+          "step": 9,
+          "component": 5,
+          "predicted": 0.20992719731695542,
+          "observed": 0.20992719731692827
+        },
+        "speed_rad_s": {
+          "max_abs": 6.306066779870889e-14,
+          "max_ratio": 2.929447510948159e-11,
+          "step": 9,
+          "component": 10,
+          "predicted": 0.32740040842831875,
+          "observed": 0.32740040842837925
+        },
+        "accel_m_s2": {
+          "max_abs": 2.9265478929119126e-12,
+          "max_ratio": 9.546739126219559e-12,
+          "step": 10,
+          "component": 5,
+          "predicted": 3.2747388516286513,
+          "observed": 3.274738851631578
+        },
+        "accel_rad_s2": {
+          "max_abs": 5.002220859751105e-11,
+          "max_ratio": 1.0467013059129434e-11,
+          "step": 20,
+          "component": 17,
+          "predicted": 43.00336615519279,
+          "observed": 43.00336615516049
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "foot_impulse_Ns": {
+          "max_abs": 5.1514348342607263e-14,
+          "max_ratio": 1.92931563549011e-12,
+          "step": 20,
+          "component": 2,
+          "predicted": 10.850420064760662,
+          "observed": 10.85042006476061
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "left_stance",
+      "seed": 2015,
+      "initial_contact": [
+        [
+          false,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "first_contact_tick": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "coverage": true,
+      "roundtrip": {
+        "pose": 3.3558745741928406e-16,
+        "velocity": 2.220446049250313e-16,
+        "control": 0.0,
+        "activation": 0.0,
+        "generalized_force": 0.0,
+        "wrench": 7.105427357601002e-15,
+        "integrated_tangent": 1.551583845779546e-17
+      },
+      "one_step_abs": {
+        "foot_force_N": 4.476419235288631e-13,
+        "root_m": 0.0,
+        "root_rad": 0.0,
+        "joint_m": 6.938893903907228e-18,
+        "joint_rad": 1.1102230246251565e-16,
+        "speed_m_s": 4.4200754167889045e-15,
+        "speed_rad_s": 5.395683899678261e-14,
+        "accel_m_s2": 5.684341886080801e-13,
+        "accel_rad_s2": 4.229150363244116e-11,
+        "activation": 0.0
+      },
+      "peaks": {
+        "foot_force_N": {
+          "max_abs": 2.120614794876019e-11,
+          "max_ratio": 2.6778942344258606e-11,
+          "step": 2,
+          "component": 0,
+          "predicted": 20.948198329550113,
+          "observed": 20.948198329528907
+        },
+        "root_m": {
+          "max_abs": 1.3877787807814457e-17,
+          "max_ratio": 6.938893903907228e-12,
+          "step": 15,
+          "component": 1,
+          "predicted": 0.0,
+          "observed": 1.3877787807814457e-17
+        },
+        "root_rad": {
+          "max_abs": 3.4964711524247287e-16,
+          "max_ratio": 1.7482355762123642e-11,
+          "step": 20,
+          "component": 0,
+          "predicted": 0.0,
+          "observed": 3.4964711524247287e-16
+        },
+        "joint_m": {
+          "max_abs": 1.8041124150158794e-16,
+          "max_ratio": 9.020562075079397e-11,
+          "step": 20,
+          "component": 2,
+          "predicted": 0.0,
+          "observed": 1.8041124150158794e-16
+        },
+        "joint_rad": {
+          "max_abs": 1.5265566588595902e-15,
+          "max_ratio": 3.0531133177191805e-11,
+          "step": 20,
+          "component": 6,
+          "predicted": 0.0,
+          "observed": 1.5265566588595902e-15
+        },
+        "speed_m_s": {
+          "max_abs": 2.7755575615628914e-14,
+          "max_ratio": 1.1999083062921579e-10,
+          "step": 7,
+          "component": 5,
+          "predicted": 0.15657069253049335,
+          "observed": 0.1565706925305211
+        },
+        "speed_rad_s": {
+          "max_abs": 2.1199708655217364e-13,
+          "max_ratio": 1.0274587681623193e-10,
+          "step": 4,
+          "component": 10,
+          "predicted": 0.3165739162137211,
+          "observed": 0.3165739162139331
+        },
+        "accel_m_s2": {
+          "max_abs": 3.1246116805050406e-12,
+          "max_ratio": 9.74305386710054e-12,
+          "step": 7,
+          "component": 5,
+          "predicted": 10.350734129467673,
+          "observed": 10.350734129464549
+        },
+        "accel_rad_s2": {
+          "max_abs": 4.229150363244116e-11,
+          "max_ratio": 8.887382242816124e-12,
+          "step": 12,
+          "component": 7,
+          "predicted": -9.248744775611067,
+          "observed": -9.24874477558424
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "foot_impulse_Ns": {
+          "max_abs": 9.769962616701378e-14,
+          "max_ratio": 3.8540228375988475e-12,
+          "step": 20,
+          "component": 2,
+          "predicted": 10.175019101324667,
+          "observed": 10.175019101324569
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "double_stance",
+      "seed": 2354,
+      "initial_contact": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "first_contact_tick": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "coverage": true,
+      "roundtrip": {
+        "pose": 2.292986861754151e-16,
+        "velocity": 2.220446049250313e-16,
+        "control": 0.0,
+        "activation": 0.0,
+        "generalized_force": 0.0,
+        "wrench": 7.105427357601002e-15,
+        "integrated_tangent": 1.1167177113757748e-16
+      },
+      "one_step_abs": {
+        "foot_force_N": 1.1084466677857563e-11,
+        "root_m": 0.0,
+        "root_rad": 1.1274451521937503e-16,
+        "joint_m": 0.0,
+        "joint_rad": 4.163336342344337e-17,
+        "speed_m_s": 3.817475849321461e-16,
+        "speed_rad_s": 4.163336342344337e-14,
+        "accel_m_s2": 2.7711166694643907e-13,
+        "accel_rad_s2": 4.644107320928015e-11,
+        "activation": 0.0
+      },
+      "peaks": {
+        "foot_force_N": {
+          "max_abs": 2.2282620193436742e-11,
+          "max_ratio": 1.1015559537127982e-11,
+          "step": 10,
+          "component": 2,
+          "predicted": 636.4157214771111,
+          "observed": 636.4157214770888
+        },
+        "root_m": {
+          "max_abs": 2.220446049250313e-16,
+          "max_ratio": 1.1102230246251565e-10,
+          "step": 20,
+          "component": 2,
+          "predicted": 0.0,
+          "observed": -2.220446049250313e-16
+        },
+        "root_rad": {
+          "max_abs": 5.56022172794526e-16,
+          "max_ratio": 2.7801108639726296e-11,
+          "step": 3,
+          "component": 0,
+          "predicted": 0.0,
+          "observed": 5.56022172794526e-16
+        },
+        "joint_m": {
+          "max_abs": 1.3877787807814457e-17,
+          "max_ratio": 6.938893903907228e-12,
+          "step": 10,
+          "component": 2,
+          "predicted": 0.0,
+          "observed": 1.3877787807814457e-17
+        },
+        "joint_rad": {
+          "max_abs": 6.619704784327496e-15,
+          "max_ratio": 1.3239409568654992e-10,
+          "step": 20,
+          "component": 6,
+          "predicted": 0.0,
+          "observed": -6.619704784327496e-15
+        },
+        "speed_m_s": {
+          "max_abs": 7.382983113757291e-15,
+          "max_ratio": 3.07999864706992e-11,
+          "step": 20,
+          "component": 2,
+          "predicted": 0.1985367462386562,
+          "observed": 0.1985367462386488
+        },
+        "speed_rad_s": {
+          "max_abs": 4.614086890342151e-13,
+          "max_ratio": 1.9096941946935998e-10,
+          "step": 14,
+          "component": 9,
+          "predicted": -2.0806957029114295,
+          "observed": -2.080695702911891
+        },
+        "accel_m_s2": {
+          "max_abs": 7.993605777301127e-13,
+          "max_ratio": 2.465100130881924e-12,
+          "step": 9,
+          "component": 2,
+          "predicted": 11.054615442301754,
+          "observed": 11.05461544230096
+        },
+        "accel_rad_s2": {
+          "max_abs": 7.668177204323001e-11,
+          "max_ratio": 2.4964334059507164e-11,
+          "step": 20,
+          "component": 9,
+          "predicted": 11.918164274066877,
+          "observed": 11.918164274142365
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "foot_impulse_Ns": {
+          "max_abs": 3.2862601528904634e-13,
+          "max_ratio": 1.1305200345612346e-11,
+          "step": 20,
+          "component": 2,
+          "predicted": 12.034285339604315,
+          "observed": 12.034285339603986
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "double_stance",
+      "seed": 2015,
+      "initial_contact": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "first_contact_tick": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "coverage": true,
+      "roundtrip": {
+        "pose": 2.292986861754151e-16,
+        "velocity": 2.220446049250313e-16,
+        "control": 0.0,
+        "activation": 0.0,
+        "generalized_force": 0.0,
+        "wrench": 7.105427357601002e-15,
+        "integrated_tangent": 6.670007535472112e-16
+      },
+      "one_step_abs": {
+        "foot_force_N": 1.318767317570746e-11,
+        "root_m": 0.0,
+        "root_rad": 3.342216702333286e-16,
+        "joint_m": 3.469446951953614e-18,
+        "joint_rad": 8.229094489164979e-17,
+        "speed_m_s": 1.0512424264419451e-15,
+        "speed_rad_s": 8.22675261247241e-14,
+        "accel_m_s2": 1.1795009413617663e-12,
+        "accel_rad_s2": 6.161826604511589e-11,
+        "activation": 0.0
+      },
+      "peaks": {
+        "foot_force_N": {
+          "max_abs": 3.524291969370097e-11,
+          "max_ratio": 1.7762412445231126e-11,
+          "step": 13,
+          "component": 5,
+          "predicted": 617.0645577386936,
+          "observed": 617.0645577386583
+        },
+        "root_m": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "root_rad": {
+          "max_abs": 6.740740125875962e-16,
+          "max_ratio": 3.370370062937981e-11,
+          "step": 18,
+          "component": 0,
+          "predicted": 0.0,
+          "observed": 6.740740125875962e-16
+        },
+        "joint_m": {
+          "max_abs": 2.0816681711721685e-17,
+          "max_ratio": 1.0408340855860843e-11,
+          "step": 12,
+          "component": 0,
+          "predicted": 0.0,
+          "observed": 2.0816681711721685e-17
+        },
+        "joint_rad": {
+          "max_abs": 6.4878658001532585e-15,
+          "max_ratio": 1.2975731600306517e-10,
+          "step": 20,
+          "component": 14,
+          "predicted": 0.0,
+          "observed": -6.4878658001532585e-15
+        },
+        "speed_m_s": {
+          "max_abs": 7.577272143066693e-15,
+          "max_ratio": 3.216517177339989e-11,
+          "step": 20,
+          "component": 2,
+          "predicted": 0.17786906229628516,
+          "observed": 0.17786906229627758
+        },
+        "speed_rad_s": {
+          "max_abs": 4.39648317751562e-13,
+          "max_ratio": 1.7881539430338847e-10,
+          "step": 14,
+          "component": 17,
+          "predicted": -2.2933576123097574,
+          "observed": -2.293357612310197
+        },
+        "accel_m_s2": {
+          "max_abs": 1.1795009413617663e-12,
+          "max_ratio": 3.2141260537331524e-12,
+          "step": 1,
+          "component": 2,
+          "predicted": 33.48703841154521,
+          "observed": 33.48703841154403
+        },
+        "accel_rad_s2": {
+          "max_abs": 9.157474778476171e-11,
+          "max_ratio": 2.397742563934241e-11,
+          "step": 0,
+          "component": 17,
+          "predicted": -409.603415357913,
+          "observed": -409.60341535800455
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "foot_impulse_Ns": {
+          "max_abs": 3.588240815588506e-13,
+          "max_ratio": 1.1664948814351807e-11,
+          "step": 20,
+          "component": 5,
+          "predicted": 12.880439608846649,
+          "observed": 12.88043960884629
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "touchdown",
+      "seed": 2354,
+      "initial_contact": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "first_contact_tick": [
+        [
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      "coverage": true,
+      "roundtrip": {
+        "pose": 3.3558745741928406e-16,
+        "velocity": 6.661338147750939e-16,
+        "control": 0.0,
+        "activation": 0.0,
+        "generalized_force": 0.0,
+        "wrench": 7.105427357601002e-15,
+        "integrated_tangent": 1.1316993474494506e-16
+      },
+      "one_step_abs": {
+        "foot_force_N": 0.0,
+        "root_m": 0.0,
+        "root_rad": 1.1145513959121702e-16,
+        "joint_m": 1.0755285551056204e-16,
+        "joint_rad": 9.402201239794294e-16,
+        "speed_m_s": 1.0527689831008047e-13,
+        "speed_rad_s": 9.397482791939638e-13,
+        "accel_m_s2": 1.0647482895365101e-11,
+        "accel_rad_s2": 9.487166607868858e-11,
+        "activation": 0.0
+      },
+      "peaks": {
+        "foot_force_N": {
+          "max_abs": 4.274625098332763e-11,
+          "max_ratio": 1.071708285877457e-11,
+          "step": 17,
+          "component": 1,
+          "predicted": 47.66258460080454,
+          "observed": 47.66258460079548
+        },
+        "root_m": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "root_rad": {
+          "max_abs": 4.45063922128302e-16,
+          "max_ratio": 2.22531961064151e-11,
+          "step": 2,
+          "component": 0,
+          "predicted": 0.0,
+          "observed": 4.45063922128302e-16
+        },
+        "joint_m": {
+          "max_abs": 6.904199434387692e-16,
+          "max_ratio": 3.452099717193846e-10,
+          "step": 18,
+          "component": 2,
+          "predicted": 0.0,
+          "observed": 6.904199434387692e-16
+        },
+        "joint_rad": {
+          "max_abs": 9.622944802112343e-15,
+          "max_ratio": 1.9245889604224686e-10,
+          "step": 20,
+          "component": 7,
+          "predicted": 0.0,
+          "observed": -9.622944802112343e-15
+        },
+        "speed_m_s": {
+          "max_abs": 1.0527689831008047e-13,
+          "max_ratio": 5.024352781944627e-10,
+          "step": 1,
+          "component": 5,
+          "predicted": 0.047666265477913854,
+          "observed": 0.04766626547801913
+        },
+        "speed_rad_s": {
+          "max_abs": 9.397482791939638e-13,
+          "max_ratio": 4.5858403171716367e-10,
+          "step": 1,
+          "component": 10,
+          "predicted": 0.24619496316830983,
+          "observed": 0.24619496316737008
+        },
+        "accel_m_s2": {
+          "max_abs": 1.0647482895365101e-11,
+          "max_ratio": 2.9489651223836365e-11,
+          "step": 1,
+          "component": 5,
+          "predicted": 30.529142487090272,
+          "observed": 30.529142487079625
+        },
+        "accel_rad_s2": {
+          "max_abs": 9.653433608036721e-11,
+          "max_ratio": 3.093287363035677e-11,
+          "step": 5,
+          "component": 10,
+          "predicted": 60.38422478836238,
+          "observed": 60.384224788458916
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "foot_impulse_Ns": {
+          "max_abs": 1.0302869668521453e-13,
+          "max_ratio": 2.7728005367680396e-12,
+          "step": 20,
+          "component": 1,
+          "predicted": 0.13261503671624075,
+          "observed": 0.13261503671622615
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "touchdown",
+      "seed": 2015,
+      "initial_contact": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "first_contact_tick": [
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ],
+      "coverage": true,
+      "roundtrip": {
+        "pose": 3.3558745741928406e-16,
+        "velocity": 6.661338147750939e-16,
+        "control": 0.0,
+        "activation": 0.0,
+        "generalized_force": 0.0,
+        "wrench": 7.105427357601002e-15,
+        "integrated_tangent": 1.551583845779546e-17
+      },
+      "one_step_abs": {
+        "foot_force_N": 0.0,
+        "root_m": 0.0,
+        "root_rad": 1.554006304468971e-17,
+        "joint_m": 1.3530843112619095e-16,
+        "joint_rad": 4.753142324176451e-16,
+        "speed_m_s": 1.3575945922994492e-13,
+        "speed_rad_s": 4.77118344832661e-13,
+        "accel_m_s2": 1.3159251466277055e-11,
+        "accel_rad_s2": 5.235278877080418e-11,
+        "activation": 0.0
+      },
+      "peaks": {
+        "foot_force_N": {
+          "max_abs": 2.3010215954855084e-10,
+          "max_ratio": 3.116054020506137e-11,
+          "step": 19,
+          "component": 2,
+          "predicted": 2791.831335174805,
+          "observed": 2791.831335174608
+        },
+        "root_m": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "root_rad": {
+          "max_abs": 5.581405389474062e-16,
+          "max_ratio": 2.7907026947370307e-11,
+          "step": 18,
+          "component": 0,
+          "predicted": 0.0,
+          "observed": 5.581405389474062e-16
+        },
+        "joint_m": {
+          "max_abs": 1.0269562977782698e-15,
+          "max_ratio": 5.134781488891349e-10,
+          "step": 18,
+          "component": 0,
+          "predicted": 0.0,
+          "observed": -1.0269562977782698e-15
+        },
+        "joint_rad": {
+          "max_abs": 6.129211721495054e-15,
+          "max_ratio": 1.2258423442990107e-10,
+          "step": 20,
+          "component": 7,
+          "predicted": 0.0,
+          "observed": -6.129211721495054e-15
+        },
+        "speed_m_s": {
+          "max_abs": 1.5437651157412802e-13,
+          "max_ratio": 7.195732115813489e-10,
+          "step": 2,
+          "component": 3,
+          "predicted": 0.0726949606341446,
+          "observed": 0.07269496063399022
+        },
+        "speed_rad_s": {
+          "max_abs": 8.364420267525929e-13,
+          "max_ratio": 3.9500390334261967e-10,
+          "step": 2,
+          "component": 10,
+          "predicted": 0.587769129297405,
+          "observed": 0.5877691292965685
+        },
+        "accel_m_s2": {
+          "max_abs": 1.6346035636161105e-11,
+          "max_ratio": 4.585168280903094e-11,
+          "step": 2,
+          "component": 3,
+          "predicted": 28.249026368778054,
+          "observed": 28.2490263687944
+        },
+        "accel_rad_s2": {
+          "max_abs": 8.86188900039997e-11,
+          "max_ratio": 2.517973229781703e-11,
+          "step": 2,
+          "component": 10,
+          "predicted": 259.7266117812955,
+          "observed": 259.7266117813841
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_ratio": 0.0,
+          "step": 0
+        },
+        "foot_impulse_Ns": {
+          "max_abs": 4.583000645652646e-13,
+          "max_ratio": 1.0553996288094496e-11,
+          "step": 20,
+          "component": 5,
+          "predicted": 19.2121577483523,
+          "observed": 19.212157748351842
+        }
+      },
+      "passed": true
+    }
+  ],
+  "passed": true
+}

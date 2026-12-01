@@ -1,0 +1,419 @@
+{
+  "xml_sha256": "db2578ad9053d99542e5de8a36d13dba990c76ca26c77fce7ee9a83408a24e0f",
+  "evaluator_sha256": "a41f3bbeaf4164ba9c96055d030592dbb1dde8cf0e3ff15947a0a52ad07a29b1",
+  "recording_sha256": "4e5ad912d8e2d05cd6179a028db1305e49f78ce7692c04bffb969f8513c58573",
+  "versions": {
+    "mujoco": "3.12.0",
+    "mujoco-warp": "3.12.0",
+    "warp-lang": "1.17.0"
+  },
+  "scene": "Bare human with level floor. Workstation 120-slot adapter masks 14 leg position servos.",
+  "method": "Single forward evaluation per fresh CPU and GPU MjData. Inputs cast to float32 identically before either forward; CPU computes in float64, CUDA in float32. No simulation steps.",
+  "tolerance_rule": "abs(CPU-CUDA) <= atol + rtol*max(abs(CPU),abs(CUDA)), per component. Archived float32 engineering bounds.",
+  "atol_rtol": {
+    "tendon_m": [
+      5e-06,
+      3e-05
+    ],
+    "arm_m_per_rad": [
+      2e-05,
+      0.0005
+    ],
+    "muscle_N": [
+      0.2,
+      0.0001
+    ],
+    "one_muscle_Nm": [
+      0.02,
+      0.0005
+    ],
+    "joint_Nm": [
+      0.05,
+      0.001
+    ],
+    "accel_m_s2": [
+      0.25,
+      0.015
+    ],
+    "accel_rad_s2": [
+      2.0,
+      0.015
+    ]
+  },
+  "cases": {
+    "walk": {
+      "source": "Walk_Comfortable_005:1194",
+      "geometry_wrap_count_glmax1_r_cpu_cuda": [
+        4,
+        4
+      ],
+      "metrics": {
+        "tendon_m": {
+          "max_abs": 6.068610930443086e-08,
+          "worst_absolute": "fhl_r",
+          "cpu": 0.40208828341102815,
+          "cuda": 0.40208834409713745,
+          "max_tolerance_ratio": 0.005024377033514415,
+          "over": 0,
+          "terms": 80
+        },
+        "arm_m_per_rad": {
+          "max_abs": 7.927420099529403e-08,
+          "worst_absolute": "vasmed_r|knee_angle_r",
+          "cpu": 0.033718367222527613,
+          "cuda": 0.03371828794832662,
+          "max_tolerance_ratio": 0.0029802278003993954,
+          "over": 0,
+          "terms": 1120
+        },
+        "muscle_N": {
+          "max_abs": 0.0009609459821149358,
+          "worst_absolute": "psoas_l",
+          "cpu": -458.031448006529,
+          "cuda": -458.0304870605469,
+          "max_tolerance_ratio": 0.003909412887675891,
+          "over": 0,
+          "terms": 80
+        },
+        "one_muscle_Nm": {
+          "max_abs": 5.3552786693963775e-05,
+          "worst_absolute": "soleus_r|knee_angle_r",
+          "cpu": 1.5445132334520617e-13,
+          "cuda": -5.3552786539512454e-05,
+          "max_tolerance_ratio": 0.002677635749826795,
+          "over": 0,
+          "terms": 1120
+        },
+        "joint_Nm": {
+          "max_abs": 7.427604192855597e-05,
+          "worst_absolute": "hip_flexion_l",
+          "cpu": -9.052279582905825,
+          "cuda": -9.052353858947754,
+          "max_tolerance_ratio": 0.0012577998517378573,
+          "over": 0,
+          "terms": 14
+        },
+        "accel_m_s2": {
+          "max_abs": 0.0009022923874386635,
+          "worst_absolute": "knee_angle_r_beta_translation1",
+          "cpu": 13.83183967794652,
+          "cuda": 13.830937385559082,
+          "max_tolerance_ratio": 0.0021339035527097217,
+          "over": 0,
+          "terms": 7
+        },
+        "accel_rad_s2": {
+          "max_abs": 0.00753889543693731,
+          "worst_absolute": "ankle_angle_r",
+          "cpu": -3947.508086104563,
+          "cuda": -3947.515625,
+          "max_tolerance_ratio": 0.000957936152599827,
+          "over": 0,
+          "terms": 45
+        }
+      },
+      "selected_actuator_force": {
+        "glmax1_r": {
+          "cpu_N": -402.05772006772145,
+          "cuda_N": -402.0577697753906,
+          "difference_N": -4.970766917722358e-05
+        },
+        "glmax3_r": {
+          "cpu_N": -221.10154397084307,
+          "cuda_N": -221.10154724121094,
+          "difference_N": -3.2703678698453587e-06
+        },
+        "vasmed_r": {
+          "cpu_N": -637.9076919067528,
+          "cuda_N": -637.907958984375,
+          "difference_N": -0.0002670776221975757
+        },
+        "glmax1_l": {
+          "cpu_N": -194.6043713996603,
+          "cuda_N": -194.60440063476562,
+          "difference_N": -2.923510533037188e-05
+        },
+        "glmax3_l": {
+          "cpu_N": -195.10867450261168,
+          "cuda_N": -195.1087188720703,
+          "difference_N": -4.436945863517394e-05
+        },
+        "vasmed_l": {
+          "cpu_N": -365.31670152967683,
+          "cuda_N": -365.3165588378906,
+          "difference_N": 0.00014269178620907041
+        }
+      }
+    },
+    "deep_minus": {
+      "source": "baseline in_range_antipodal_diagnostic",
+      "geometry_wrap_count_glmax1_r_cpu_cuda": [
+        6,
+        6
+      ],
+      "metrics": {
+        "tendon_m": {
+          "max_abs": 1.4347182403229297e-07,
+          "worst_absolute": "glmax2_r",
+          "cpu": 0.29821643787278046,
+          "cuda": 0.2982165813446045,
+          "max_tolerance_ratio": 0.013988698930642668,
+          "over": 0,
+          "terms": 80
+        },
+        "arm_m_per_rad": {
+          "max_abs": 0.000661253309158491,
+          "worst_absolute": "glmax1_r|hip_rotation_r",
+          "cpu": 0.009640363665016485,
+          "cuda": 0.010301616974174976,
+          "max_tolerance_ratio": 26.291532914259225,
+          "over": 2,
+          "terms": 1120
+        },
+        "muscle_N": {
+          "max_abs": 0.0020572729255263766,
+          "worst_absolute": "psoas_l",
+          "cpu": -604.5036189966057,
+          "cuda": -604.5056762695312,
+          "max_tolerance_ratio": 0.007898899757719232,
+          "over": 0,
+          "terms": 80
+        },
+        "one_muscle_Nm": {
+          "max_abs": 0.9228209001148002,
+          "worst_absolute": "glmax1_r|hip_rotation_r",
+          "cpu": -13.453729438407265,
+          "cuda": -14.376550338522065,
+          "max_tolerance_ratio": 33.94186995569834,
+          "over": 2,
+          "terms": 1120
+        },
+        "joint_Nm": {
+          "max_abs": 0.9228004082413541,
+          "worst_absolute": "hip_rotation_r",
+          "cpu": 28.021107064125143,
+          "cuda": 27.09830665588379,
+          "max_tolerance_ratio": 11.827573883089217,
+          "over": 2,
+          "terms": 14
+        },
+        "accel_m_s2": {
+          "max_abs": 0.1518112189179135,
+          "worst_absolute": "root_y",
+          "cpu": -81.79813232356256,
+          "cuda": -81.94994354248047,
+          "max_tolerance_ratio": 0.10262721367522887,
+          "over": 0,
+          "terms": 7
+        },
+        "accel_rad_s2": {
+          "max_abs": 21.69412167121277,
+          "worst_absolute": "hip_rotation_r",
+          "cpu": 653.623870206369,
+          "cuda": 631.9297485351562,
+          "max_tolerance_ratio": 1.837806136821119,
+          "over": 2,
+          "terms": 45
+        }
+      },
+      "selected_actuator_force": {
+        "glmax1_r": {
+          "cpu_N": -1395.5624399553458,
+          "cuda_N": -1395.5625,
+          "difference_N": -6.004465421938221e-05
+        },
+        "glmax3_r": {
+          "cpu_N": -366.54711993288583,
+          "cuda_N": -366.5470886230469,
+          "difference_N": 3.13098389597144e-05
+        },
+        "vasmed_r": {
+          "cpu_N": -478.43721734629474,
+          "cuda_N": -478.43585205078125,
+          "difference_N": 0.0013652955134944023
+        },
+        "glmax1_l": {
+          "cpu_N": -452.0200516332265,
+          "cuda_N": -452.0200500488281,
+          "difference_N": 1.5843983760532865e-06
+        },
+        "glmax3_l": {
+          "cpu_N": -295.5637241389035,
+          "cuda_N": -295.56378173828125,
+          "difference_N": -5.7599377726091916e-05
+        },
+        "vasmed_l": {
+          "cpu_N": -478.4372173462919,
+          "cuda_N": -478.4383850097656,
+          "difference_N": -0.0011676634737227687
+        }
+      }
+    },
+    "deep_plus": {
+      "source": "baseline in_range_antipodal_diagnostic",
+      "geometry_wrap_count_glmax1_r_cpu_cuda": [
+        6,
+        6
+      ],
+      "metrics": {
+        "tendon_m": {
+          "max_abs": 1.260438173833478e-07,
+          "worst_absolute": "glmax1_r",
+          "cpu": 0.26759611876819434,
+          "cuda": 0.2675962448120117,
+          "max_tolerance_ratio": 0.013988698930642668,
+          "over": 0,
+          "terms": 80
+        },
+        "arm_m_per_rad": {
+          "max_abs": 0.02685573435834314,
+          "worst_absolute": "glmax1_r|hip_rotation_r",
+          "cpu": -0.007652913401636139,
+          "cuda": 0.019202820956707,
+          "max_tolerance_ratio": 907.245091512846,
+          "over": 3,
+          "terms": 1120
+        },
+        "muscle_N": {
+          "max_abs": 0.0032362474319143075,
+          "worst_absolute": "glmax1_r",
+          "cpu": -1395.562925861943,
+          "cuda": -1395.566162109375,
+          "max_tolerance_ratio": 0.009530803634537056,
+          "over": 0,
+          "terms": 80
+        },
+        "one_muscle_Nm": {
+          "max_abs": 37.47892936238047,
+          "worst_absolute": "glmax1_r|hip_rotation_r",
+          "cpu": 10.680122218155406,
+          "cuda": -26.798807144225066,
+          "max_tolerance_ratio": 1122.1436718610812,
+          "over": 3,
+          "terms": 1120
+        },
+        "joint_Nm": {
+          "max_abs": 37.47890132743981,
+          "worst_absolute": "hip_rotation_r",
+          "cpu": 52.154988706895374,
+          "cuda": 14.676087379455566,
+          "max_tolerance_ratio": 366.8827318357876,
+          "over": 3,
+          "terms": 14
+        },
+        "accel_m_s2": {
+          "max_abs": 10.088714450106252,
+          "worst_absolute": "root_z",
+          "cpu": 67.50614944149531,
+          "cuda": 77.59486389160156,
+          "max_tolerance_ratio": 7.135264612796178,
+          "over": 7,
+          "terms": 7
+        },
+        "accel_rad_s2": {
+          "max_abs": 876.7691415129973,
+          "worst_absolute": "hip_rotation_r",
+          "cpu": 1193.147467929013,
+          "cuda": 316.3783264160156,
+          "max_tolerance_ratio": 44.06492430590876,
+          "over": 29,
+          "terms": 45
+        }
+      },
+      "selected_actuator_force": {
+        "glmax1_r": {
+          "cpu_N": -1395.562925861943,
+          "cuda_N": -1395.566162109375,
+          "difference_N": -0.0032362474319143075
+        },
+        "glmax3_r": {
+          "cpu_N": -366.5472706108999,
+          "cuda_N": -366.54730224609375,
+          "difference_N": -3.163519386362168e-05
+        },
+        "vasmed_r": {
+          "cpu_N": -478.4372173462981,
+          "cuda_N": -478.43585205078125,
+          "difference_N": 0.001365295516848164
+        },
+        "glmax1_l": {
+          "cpu_N": -452.0200516332265,
+          "cuda_N": -452.0200500488281,
+          "difference_N": 1.5843983760532865e-06
+        },
+        "glmax3_l": {
+          "cpu_N": -295.5637241389035,
+          "cuda_N": -295.56378173828125,
+          "difference_N": -5.7599377726091916e-05
+        },
+        "vasmed_l": {
+          "cpu_N": -478.4372173462919,
+          "cuda_N": -478.4383850097656,
+          "difference_N": -0.0011676634737227687
+        }
+      }
+    }
+  },
+  "device": "NVIDIA GeForce RTX 4090",
+  "all_compared_compiled_fields_equal_after_cast": true,
+  "compiled_fields": [
+    "actuator_acc0",
+    "actuator_biasprm",
+    "actuator_biastype",
+    "actuator_dynprm",
+    "actuator_dyntype",
+    "actuator_gainprm",
+    "actuator_gaintype",
+    "actuator_gear",
+    "actuator_lengthrange",
+    "actuator_trnid",
+    "body_inertia",
+    "body_mass",
+    "dof_damping",
+    "eq_data",
+    "geom_pos",
+    "geom_size",
+    "jnt_actfrcrange",
+    "jnt_range",
+    "wrap_objid",
+    "wrap_prm",
+    "wrap_type"
+  ],
+  "cpu_options": {
+    "timestep": 0.001,
+    "gravity": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "integrator": 3,
+    "solver": 2,
+    "cone": 1,
+    "iterations": 100,
+    "tolerance": 1e-08,
+    "ls_iterations": 50,
+    "ls_tolerance": 0.01,
+    "impratio": 5.0,
+    "disableflags": 0,
+    "enableflags": 0
+  },
+  "cuda_options": {
+    "timestep": 0.0010000000474974513,
+    "gravity": [
+      0.0,
+      0.0,
+      -9.8100004196167
+    ],
+    "integrator": 3,
+    "solver": 2,
+    "cone": 1,
+    "iterations": 100,
+    "tolerance": 9.999999974752427e-07,
+    "ls_iterations": 50,
+    "ls_tolerance": 0.009999999776482582,
+    "impratio": 5.000000119738018,
+    "disableflags": 0,
+    "enableflags": 0
+  },
+  "masked_lower_gain_and_bias_zero": true
+}

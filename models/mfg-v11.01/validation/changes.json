@@ -1,6 +1,6 @@
 {
   "upstream_revision": "68dfda15ec96a921b7fe2d1e66313f7acccaeb72",
-  "scope": "The same 93 human XML attribute edits apply to each of the two scenes. Coordinates and values are expressed in the source MJCF body frames.",
+  "scope": "Human MJCF changes relative to the locked upstream version; anatomical asset cleanup is listed independently. Coordinates and values use source body frames.",
   "edits": [
     {
       "path": ".//worldbody//site",
@@ -300,22 +300,6 @@
     },
     {
       "path": "actuator/general",
-      "name": "glmax3_l",
-      "attribute": "gainprm",
-      "before": "1.36664 1.8 929.762 1 0.322928 3.5 10 1.93452 1.4",
-      "after": "1.36664 1.8 928.184 1 0.824721 3.5 10 1.37074 1.4",
-      "basis": "same right-side muscle and mirrored route"
-    },
-    {
-      "path": "actuator/general",
-      "name": "glmax3_l",
-      "attribute": "biasprm",
-      "before": "1.36664 1.8 929.762 1 0.322928 3.5 10 1.93452 1.4",
-      "after": "1.36664 1.8 928.184 1 0.824721 3.5 10 1.37074 1.4",
-      "basis": "same right-side muscle and mirrored route"
-    },
-    {
-      "path": "actuator/general",
       "name": "glmed1_l",
       "attribute": "gainprm",
       "before": "0.103084 1.4555 1018.93 1 4.15271e-06 3.48299 10 1.46926 1.4",
@@ -668,19 +652,35 @@
     },
     {
       "path": "actuator/general",
+      "name": "vasmed_r",
+      "attribute": "gainprm",
+      "before": "1.14989 1.61299 2423.69 1 0.682608 3.5 10 1.40617 1.4",
+      "after": "1.14989 1.61299 2423.69 1 0.412194 3.5 10 1.40617 1.4",
+      "basis": "Use the upstream left-side lmin on both sides. The OpenSim comparison supports greater active knee-extension force at short lengths."
+    },
+    {
+      "path": "actuator/general",
       "name": "vasmed_l",
       "attribute": "gainprm",
       "before": "1.14989 1.61299 2422.17 1 0.412194 3.49301 10 1.4918 1.4",
-      "after": "1.14989 1.61299 2423.69 1 0.682608 3.5 10 1.40617 1.4",
-      "basis": "same right-side muscle and mirrored route"
+      "after": "1.14989 1.61299 2423.69 1 0.412194 3.5 10 1.40617 1.4",
+      "basis": "Mirror right-side parameters except lmin. The upstream left-side lmin restores active knee-extension force at short lengths, supported by the OpenSim comparison."
+    },
+    {
+      "path": "actuator/general",
+      "name": "vasmed_r",
+      "attribute": "biasprm",
+      "before": "1.14989 1.61299 2423.69 1 0.682608 3.5 10 1.40617 1.4",
+      "after": "1.14989 1.61299 2423.69 1 0.412194 3.5 10 1.40617 1.4",
+      "basis": "Use the upstream left-side lmin on both sides. The OpenSim comparison supports greater active knee-extension force at short lengths."
     },
     {
       "path": "actuator/general",
       "name": "vasmed_l",
       "attribute": "biasprm",
       "before": "1.14989 1.61299 2422.17 1 0.412194 3.49301 10 1.4918 1.4",
-      "after": "1.14989 1.61299 2423.69 1 0.682608 3.5 10 1.40617 1.4",
-      "basis": "same right-side muscle and mirrored route"
+      "after": "1.14989 1.61299 2423.69 1 0.412194 3.5 10 1.40617 1.4",
+      "basis": "Mirror right-side parameters except lmin. The upstream left-side lmin restores active knee-extension force at short lengths, supported by the OpenSim comparison."
     },
     {
       "path": ".//worldbody//geom",
@@ -745,6 +745,76 @@
       "before": "Gmax1_at_pelvis_l_site_glmax1_l_side",
       "after": null,
       "basis": "Use the shortest exterior sphere arc: forced-side switching produced 34–56 mm jumps in deep hip flexion. The named marker remains in the body."
+    },
+    {
+      "path": ".",
+      "name": "mujoco",
+      "attribute": "model",
+      "before": "MFG_ZXY_V11",
+      "after": "mfg-v11.01",
+      "basis": "Identify the released human model."
+    },
+    {
+      "path": "include",
+      "name": "Raj_fullbody_mesh_V11.xml",
+      "attribute": "file",
+      "before": "Raj_fullbody_mesh_V11.xml",
+      "after": "mfg-v11.01-meshes.xml",
+      "basis": "Load only the 33 in-use anatomical meshes."
+    },
+    {
+      "path": "actuator/general",
+      "name": "glmax3_r",
+      "attribute": "lengthrange",
+      "before": "0.297946 0.474778",
+      "after": "0.200436798 0.293702965",
+      "basis": "Sagittal path-length sample endpoints used to encode the fitted force-length model. This is a length normalization interval."
+    },
+    {
+      "path": "actuator/general",
+      "name": "glmax3_r",
+      "attribute": "gainprm",
+      "before": "1.36664 1.8 928.184 1 0.824721 3.5 10 1.37074 1.4",
+      "after": "0.76661600 1.28033707 928.184 1 0.37969097 1.69420884 10 0.42329029 1.4",
+      "basis": "Static calibration against equally weighted native Rajagopal2016 and RajagopalLaiUhlrich2023 at six sagittal poses. Fit active and elastic passive tendon forces normalized by each donor’s maximum force. Evaluate 15 multiaxial holdout poses. Preserve the MFG path, maximum force and force-velocity parameters."
+    },
+    {
+      "path": "actuator/general",
+      "name": "glmax3_r",
+      "attribute": "biasprm",
+      "before": "1.36664 1.8 928.184 1 0.824721 3.5 10 1.37074 1.4",
+      "after": "0.76661600 1.28033707 928.184 1 0.37969097 1.69420884 10 0.42329029 1.4",
+      "basis": "Static calibration against equally weighted native Rajagopal2016 and RajagopalLaiUhlrich2023 at six sagittal poses. Fit active and elastic passive tendon forces normalized by each donor’s maximum force. Evaluate 15 multiaxial holdout poses. Preserve the MFG path, maximum force and force-velocity parameters."
+    },
+    {
+      "path": "actuator/general",
+      "name": "glmax3_l",
+      "attribute": "lengthrange",
+      "before": "0.297946 0.474778",
+      "after": "0.200436798 0.293702965",
+      "basis": "Sagittal path-length sample endpoints used to encode the fitted force-length model. This is a length normalization interval."
+    },
+    {
+      "path": "actuator/general",
+      "name": "glmax3_l",
+      "attribute": "gainprm",
+      "before": "1.36664 1.8 929.762 1 0.322928 3.5 10 1.93452 1.4",
+      "after": "0.76661600 1.28033707 928.184 1 0.37969097 1.69420884 10 0.42329029 1.4",
+      "basis": "Static calibration against equally weighted native Rajagopal2016 and RajagopalLaiUhlrich2023 at six sagittal poses. Fit active and elastic passive tendon forces normalized by each donor’s maximum force. Evaluate 15 multiaxial holdout poses. Preserve the MFG path, maximum force and force-velocity parameters."
+    },
+    {
+      "path": "actuator/general",
+      "name": "glmax3_l",
+      "attribute": "biasprm",
+      "before": "1.36664 1.8 929.762 1 0.322928 3.5 10 1.93452 1.4",
+      "after": "0.76661600 1.28033707 928.184 1 0.37969097 1.69420884 10 0.42329029 1.4",
+      "basis": "Static calibration against equally weighted native Rajagopal2016 and RajagopalLaiUhlrich2023 at six sagittal poses. Fit active and elastic passive tendon forces normalized by each donor’s maximum force. Evaluate 15 multiaxial holdout poses. Preserve the MFG path, maximum force and force-velocity parameters."
     }
-  ]
+  ],
+  "mesh_include_change": {
+    "input": "Raj_fullbody_mesh_V11.xml",
+    "removed_asset": "shanksleeve",
+    "removed_external_file": "shanksleeve_assem.stl",
+    "reason": "The human model uses all 33 anatomical meshes and never references this device mesh."
+  }
 }

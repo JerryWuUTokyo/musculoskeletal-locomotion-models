@@ -1,0 +1,70 @@
+{
+  "id": "mfg-v11.01",
+  "family": "MFG Raj2015 V11",
+  "format": "MuJoCo MJCF",
+  "sources": {
+    "mfg": {
+      "role": "Original human MJCF and shared mesh include",
+      "repository": "https://github.com/jsy0323/exo_terrain",
+      "commit": "68dfda15ec96a921b7fe2d1e66313f7acccaeb72",
+      "directory": "Env/MFG_Musculoskelet_V11",
+      "license": "MIT (upstream repository)",
+      "license_url": "https://github.com/jsy0323/exo_terrain/blob/f1f54a8c697c4d61da7e90100a9f4225108dff0b/LICENSE",
+      "identical_inputs_in_licensed_revision": "f1f54a8c697c4d61da7e90100a9f4225108dff0b"
+    },
+    "myosim": {
+      "role": "Comparison source for lower-limb muscle parameters and anatomy",
+      "repository": "https://github.com/MyoHub/myo_sim",
+      "tag": "v0.2.5",
+      "commit": "5cd36ee4d823bced6cbd7c02424458ed0fefb2b2",
+      "directory": "myo_sim/models/leg",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/MyoHub/myo_sim/blob/5cd36ee4d823bced6cbd7c02424458ed0fefb2b2/LICENSE"
+    },
+    "opensim": {
+      "role": "Native reference models for static muscle force, path length and moment arm comparisons. Source files are used for validation only.",
+      "repository": "https://github.com/opensim-org/opensim-models",
+      "commit": "d9b05d470b1a481c222372c85b75772faf8f7792",
+      "directory": "Models/Rajagopal",
+      "files_sha256": {
+        "Rajagopal2016.osim": "3f5c5f23e486073f2ad2aa4a4967ffe2fcdd582b1e355512bc54f70c36376bf4",
+        "RajagopalLaiUhlrich2023.osim": "8f30d0b64750b87eb7f705907862590535212b4afd7e919faa3fd7d1683d22ec"
+      }
+    }
+  },
+  "inputs": {
+    "MFG_Raj2015_V11.xml": "155cd3c496170bfddb9487dac6005bffde04afb7f013b7130ee664196dbb7100",
+    "Raj_fullbody_mesh_V11.xml": "6da8d4b84fe9ddb132f3d957c1b3e9ba6520cdd4f9c0e13e065fe87578404f52"
+  },
+  "variants": {
+    "human": {
+      "input": "MFG_Raj2015_V11.xml",
+      "mjcf": "mjcf/mfg-v11.01.xml",
+      "prepared_sha256": "db2578ad9053d99542e5de8a36d13dba990c76ca26c77fce7ee9a83408a24e0f",
+      "muscle_mode_controls": {
+        "muscle": 80,
+        "upper_body_servo": 26,
+        "ankle_motor": 0
+      }
+    }
+  },
+  "validation": {
+    "summary": "validation/summary.json",
+    "smoke": "validation/smoke.py",
+    "glmax1_guard": "validation/check_wrap.py",
+    "opensim_reference": "validation/opensim/opensim_reference.py",
+    "glmax1_guard_result": "validation/glmax1_wrap.json",
+    "static_comparison": "validation/opensim/comparison.json",
+    "calibration": "validation/opensim/calibration.json",
+    "mirror_dynamics": "validation/mirror_results.json",
+    "frozen_policy": "validation/frozen_policy.json",
+    "cuda_forward": "validation/cuda_forward.json"
+  },
+  "version": "11.01",
+  "anatomical_meshes": {
+    "input": "Raj_fullbody_mesh_V11.xml",
+    "file": "mfg-v11.01-meshes.xml",
+    "sha256": "3601ab5950f8fa3abd61a835364d0b3b04e26b46b814e75bc689ac3b71d59647",
+    "inline_human_meshes": 33
+  }
+}

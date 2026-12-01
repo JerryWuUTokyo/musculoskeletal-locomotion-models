@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- MFG symmetric research variant. Modified from jsy0323/exo_terrain (MIT): bilateral muscle paths and parameters, scapular inertia, and glmax1 wrapping. See the model README and repository NOTICE.md for source revisions and attribution. -->
-<mujoco model="MFG_ZXY_V11">
-	<include file="Raj_fullbody_mesh_V11.xml"/>
+<!-- mfg-v11.01. Modified from jsy0323/exo_terrain (MIT). See README.md, validation/changes.json and NOTICE.md for changes and attribution. -->
+<mujoco model="mfg-v11.01">
+	<include file="mfg-v11.01-meshes.xml"/>
 	
 	<compiler angle="radian" balanceinertia="true" boundmass="0.001" boundinertia="0.001"/>
 	
@@ -730,9 +730,9 @@
 			gainprm="0.684001 1.42041 1308.46 1 0 3.44601 10 1.22459 1.4"
 			biasprm="0.684001 1.42041 1308.46 1 0 3.44601 10 1.22459 1.4"/>
 		<general name="glmax3_r" tendon="glmax3_r_tendon" class="ZXYmuscle"
-			lengthrange="0.297946 0.474778"
-			gainprm="1.36664 1.8 928.184 1 0.824721 3.5 10 1.37074 1.4"
-			biasprm="1.36664 1.8 928.184 1 0.824721 3.5 10 1.37074 1.4"/>
+			lengthrange="0.200436798 0.293702965"
+			gainprm="0.76661600 1.28033707 928.184 1 0.37969097 1.69420884 10 0.42329029 1.4"
+			biasprm="0.76661600 1.28033707 928.184 1 0.37969097 1.69420884 10 0.42329029 1.4"/>
 		<general name="glmed1_r" tendon="glmed1_r_tendon" class="ZXYmuscle"
 			lengthrange="0.063342 0.162068"
 			gainprm="0.103084 1.4555 1018.46 1 0 3.49286 10 1.55125 1.4"
@@ -823,8 +823,8 @@
 			biasprm="0.754438 1.8 5318.07 1 0.3408 3.5 10 2 1.4"/>
 		<general name="vasmed_r" tendon="vasmed_r_tendon" class="ZXYmuscle"
 			lengthrange="0.311214 0.356041"
-			gainprm="1.14989 1.61299 2423.69 1 0.682608 3.5 10 1.40617 1.4"
-			biasprm="1.14989 1.61299 2423.69 1 0.682608 3.5 10 1.40617 1.4"/>
+			gainprm="1.14989 1.61299 2423.69 1 0.412194 3.5 10 1.40617 1.4"
+			biasprm="1.14989 1.61299 2423.69 1 0.412194 3.5 10 1.40617 1.4"/>
 		<general name="addbrev_l" tendon="addbrev_l_tendon" class="ZXYmuscle"
 			lengthrange="0.0748245 0.186181"  
 			gainprm="0.381903 1.46199 604.625 1 0.0669801 2.99607 10 1.34206 1.4"
@@ -890,9 +890,9 @@
 			gainprm="0.684001 1.42041 1308.46 1 0 3.44601 10 1.22459 1.4"
 			biasprm="0.684001 1.42041 1308.46 1 0 3.44601 10 1.22459 1.4"/>
 		<general name="glmax3_l" tendon="glmax3_l_tendon" class="ZXYmuscle"
-			lengthrange="0.297946 0.474778"
-			gainprm="1.36664 1.8 928.184 1 0.824721 3.5 10 1.37074 1.4"
-			biasprm="1.36664 1.8 928.184 1 0.824721 3.5 10 1.37074 1.4"/>
+			lengthrange="0.200436798 0.293702965"
+			gainprm="0.76661600 1.28033707 928.184 1 0.37969097 1.69420884 10 0.42329029 1.4"
+			biasprm="0.76661600 1.28033707 928.184 1 0.37969097 1.69420884 10 0.42329029 1.4"/>
 		<general name="glmed1_l" tendon="glmed1_l_tendon" class="ZXYmuscle"
 			lengthrange="0.063342 0.162068"
 			gainprm="0.103084 1.4555 1018.46 1 0 3.49286 10 1.55125 1.4"
@@ -983,8 +983,8 @@
 			biasprm="0.754438 1.8 5318.07 1 0.3408 3.5 10 2 1.4"/>
 		<general name="vasmed_l" tendon="vasmed_l_tendon" class="ZXYmuscle"
 			lengthrange="0.311214 0.356041"
-			gainprm="1.14989 1.61299 2423.69 1 0.682608 3.5 10 1.40617 1.4"
-			biasprm="1.14989 1.61299 2423.69 1 0.682608 3.5 10 1.40617 1.4"/>
+			gainprm="1.14989 1.61299 2423.69 1 0.412194 3.5 10 1.40617 1.4"
+			biasprm="1.14989 1.61299 2423.69 1 0.412194 3.5 10 1.40617 1.4"/>
 	
 		<position class="low_position" name="hip_flexion_r" joint="hip_flexion_r" kp="2500"/>
 		<position class="low_position" name="hip_adduction_r" joint="hip_adduction_r" kp="2000"/>

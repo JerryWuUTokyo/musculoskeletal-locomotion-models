@@ -1,0 +1,56 @@
+{
+  "glmax3": {
+    "sagittal_calibration_deg": [
+      -15,
+      0,
+      15,
+      30,
+      45,
+      60
+    ],
+    "L0_effective_m": 0.1815502100624632,
+    "LT_effective_m": 0.06125750155831526,
+    "lengthrange_m": [
+      0.2004367975262282,
+      0.293702965181182
+    ],
+    "gainprm_and_biasprm": [
+      0.766616000719733,
+      1.2803370678717076,
+      928.184,
+      1.0,
+      0.37969096683847503,
+      1.6942088437434655,
+      10.0,
+      0.42329028535411267,
+      1.4
+    ],
+    "fit_independent_scalars": 5,
+    "normalization": "Mean of the two static a=1 donor normalized fiber lengths; linear regression versus MFG whole path. The path endpoints encode the fitted affine mapping.",
+    "shape": "Minimize equal-weight squared errors in active and passive tendon-axis forces, each divided by its own F0. Passive uses the elastic component at requested zero activation."
+  },
+  "vasmed": {
+    "selection_knee_deg": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120
+    ],
+    "candidates": {
+      "r": {
+        "source_lmin": 0.682608,
+        "normalized_active_rmse": 0.2723759726369379
+      },
+      "l": {
+        "source_lmin": 0.412194,
+        "normalized_active_rmse": 0.17003363687719728
+      }
+    },
+    "selected_lmin": 0.412194
+  }
+}

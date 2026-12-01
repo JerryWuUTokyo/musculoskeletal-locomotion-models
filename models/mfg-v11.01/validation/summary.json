@@ -1,55 +1,92 @@
 {
-  "model": "mfg-v11-symmetric",
+  "model": "mfg-v11.01",
   "provenance": {
     "upstream_repository": "https://github.com/jsy0323/exo_terrain",
     "upstream_commit": "68dfda15ec96a921b7fe2d1e66313f7acccaeb72",
     "model_generation_commit_in_research_checkout": "03e6af295080",
     "followup_evaluation_commit_in_research_checkout": "b18458c1fbc8"
   },
-  "verified_models": {
-    "MFG_Raj2015_V11_symmetric.xml": {
-      "sha256": "8e7e76e8a5b012c34ea89703366273f5dd2a2086339be8862fad70edb4a3b9dd",
-      "muscles": 80,
-      "upper_body_position_servos": 26,
-      "device_motors": [],
-      "ordered_actuator_names_sha256": "ca851c9ac5886b33abae3b1371703a87209b822caf3f040ccbd0c00660cec5b1"
-    },
-    "MFG_Raj2015_V11_randomterrainexo_symmetric.xml": {
-      "sha256": "390fae4d8f2b03650bfeba855b8e4c037ff2d0e25301f8a1a4c7b1f0cc7adbbe",
-      "muscles": 80,
-      "upper_body_position_servos": 26,
-      "device_motors": ["ankle_motor_r", "ankle_motor_l"],
-      "ordered_actuator_names_sha256": "571b7e1d1f1b00cec1a8d4bd787cafe72c513eedc3b0af601a7952dacfb810b3"
-    }
-  },
   "human_muscle_mode": {
     "raw_lower_position_servos_removed": 14,
     "mass_kg": 76.0302,
-    "neutral_center_of_mass_world_m": [-0.07262836, 0.0, 0.94490035],
+    "neutral_center_of_mass_world_m": [
+      -0.07262836,
+      0.0,
+      0.94490035
+    ],
     "name_digest_encoding": "UTF-8 actuator names joined with LF, with no trailing LF"
   },
   "historical_evaluation": {
-    "scope": "Aggregate measurements from earlier research evaluations. The public smoke test exercises compilation, the control interface, patellar reset, and a short CPU step sequence. The frozen policies and reference motions used in the historical evaluations are external inputs.",
-    "runtime": {"mujoco": "3.12.0", "mujoco_warp": "3.12.0", "warp": "1.17.0", "physics_step_s": 0.001, "control_period_s": 0.02},
-    "cpu_mirror_dynamics": {"scenarios": 10, "steps_each": 20, "symmetric_passed": 10, "original_passed": 0, "conditions": ["flight", "right stance", "left stance", "double stance", "touchdown"]},
+    "scope": "Aggregate from prior studies of the predecessor identified by source_human_sha256. The public smoke test exercises the released model. Historical frozen policies and reference motions are external inputs.",
+    "runtime": {
+      "mujoco": "3.12.0",
+      "mujoco_warp": "3.12.0",
+      "warp": "1.17.0",
+      "physics_step_s": 0.001,
+      "control_period_s": 0.02
+    },
+    "cpu_mirror_dynamics": {
+      "scenarios": 10,
+      "steps_each": 20,
+      "symmetric_passed": 10,
+      "original_passed": 0,
+      "conditions": [
+        "flight",
+        "right stance",
+        "left stance",
+        "double stance",
+        "touchdown"
+      ]
+    },
     "frozen_policy": {
       "total_episodes_including_additional_checks": 70,
       "simulated_seconds": 830.72,
       "task_scene": "Human on level ground. Assistance was direct hip torque at nominal phase with pulse width 0.36 stride and a quarter of the target impulse.",
       "main_symmetric_trials": [
-        {"task": "walk", "horizon_s": 18, "trials_per_condition": 4, "completed_unassisted": 4, "completed_assisted": 4, "minimum_full_cycles_per_foot_unassisted": 15, "minimum_full_cycles_per_foot_assisted": 16},
-        {"task": "run", "horizon_s": 15, "trials_per_condition": 4, "completed_unassisted": 4, "completed_assisted": 4, "minimum_full_cycles_per_foot_across_both_conditions": 17},
-        {"task": "left_turn", "horizon_s": 10, "trials_per_condition": 2, "completed_unassisted": 1, "completed_assisted": 1},
-        {"task": "right_turn", "horizon_s": 10, "trials_per_condition": 2, "completed_unassisted": 1, "completed_assisted": 1}
+        {
+          "task": "walk",
+          "horizon_s": 18,
+          "trials_per_condition": 4,
+          "completed_unassisted": 4,
+          "completed_assisted": 4,
+          "minimum_full_cycles_per_foot_unassisted": 15,
+          "minimum_full_cycles_per_foot_assisted": 16
+        },
+        {
+          "task": "run",
+          "horizon_s": 15,
+          "trials_per_condition": 4,
+          "completed_unassisted": 4,
+          "completed_assisted": 4,
+          "minimum_full_cycles_per_foot_across_both_conditions": 17
+        },
+        {
+          "task": "left_turn",
+          "horizon_s": 10,
+          "trials_per_condition": 2,
+          "completed_unassisted": 1,
+          "completed_assisted": 1
+        },
+        {
+          "task": "right_turn",
+          "horizon_s": 10,
+          "trials_per_condition": 2,
+          "completed_unassisted": 1,
+          "completed_assisted": 1
+        }
       ],
       "limits": "Additional slow turns had zero strict passes out of four for each model. A separate descending run start terminated at 2.22 s on the symmetric model without extra perturbation. Trial counts describe these starting states only."
     },
     "deep_hip_wrap": {
       "actuator": "glmax1_r",
-      "hip_flexion_adduction_rotation_deg": [88.520, 11.562, -25.031],
+      "hip_flexion_adduction_rotation_deg": [
+        88.52,
+        11.562,
+        -25.031
+      ],
       "activation": 0.35,
       "velocity": "zero at all joints",
-      "flexion_offset_each_side_rad": 0.000001,
+      "flexion_offset_each_side_rad": 1e-06,
       "single_muscle_flexion_moment_difference_Nm": 109.9003,
       "monitor": "Distance of the moving P3 endpoint to the ray from the wrap sphere center away from P2",
       "sample_based_warning_distance_mm": 3,
@@ -57,8 +94,18 @@
       "coverage": "References sampled every 10 ms, frozen episodes every 20 ms, and saved recovery states. Coverage does not establish smoothness over the full joint ranges."
     },
     "length_calibration": {
-      "muscles_outside_lengthrange_in_reference_scan": ["bfsh", "glmax3", "psoas", "vasint", "vaslat", "vasmed"],
-      "needs_independent_calibration": ["glmax3", "vasmed"],
+      "muscles_outside_lengthrange_in_reference_scan": [
+        "bfsh",
+        "glmax3",
+        "psoas",
+        "vasint",
+        "vaslat",
+        "vasmed"
+      ],
+      "needs_independent_calibration": [
+        "glmax3",
+        "vasmed"
+      ],
       "psoas": "The reconstructed passive tension reached about 9.78 kN at an extreme stretched posture on both sides. Maximum passive tension across the symmetric main walk, run and turning trials was 743 N.",
       "scope": "The measurements address internal mechanics. Human physiological validation of absolute muscle forces remains open."
     },
@@ -72,6 +119,16 @@
       "single_walking_reset_foot_load_difference_N": 158.67,
       "limitation": "Contact classification changed at one real reset near the contact boundary. Matching the float32 initial state reconciled the contacts at that reset. Standard unpatched Warp can give different muscle and ankle moments."
     },
-    "ankle_device_scope": "A separate 20 ms airborne cable-motor test covered the 108-channel ankle scene. Sustained locomotion on its terrain was not qualified."
+    "source_human_sha256": "8e7e76e8a5b012c34ea89703366273f5dd2a2086339be8862fad70edb4a3b9dd"
+  },
+  "verified_models": {
+    "mfg-v11.01.xml": {
+      "sha256": "db2578ad9053d99542e5de8a36d13dba990c76ca26c77fce7ee9a83408a24e0f",
+      "muscles": 80,
+      "upper_body_position_servos": 26,
+      "device_motors": [],
+      "ordered_actuator_names_sha256": "ca851c9ac5886b33abae3b1371703a87209b822caf3f040ccbd0c00660cec5b1",
+      "inline_meshes": 33
+    }
   }
 }
