@@ -5,6 +5,7 @@
 | 模型 | 直接来源 | 运行接口 | 验证范围 |
 |---|---|---|---|
 | [mfg-v11.01](models/mfg-v11.01/README.md) | MFG 课题组 exo_terrain | MuJoCo 独立人体，80 路肌肉兴奋＋26 路上身位置控制 | 与两个原生 OpenSim 模型的肌力和力臂对照、CPU 接口与动力学检查。适用姿态见条目说明 |
+| [myoleg_actuators](models/myoleg_actuators/README.md) | 官方 MyoSim v0.2.5 下肢与 mfg-v11.01 上身 | 80 路肌肉兴奋＋26 路上身直接力矩。可选备用通道独立于策略 | 供体逐项对照、整机镜像、CPU/CUDA 备用关闭等效性、既有 PPO 与步行任务接口 |
 
 ### 从第一个模型开始
 

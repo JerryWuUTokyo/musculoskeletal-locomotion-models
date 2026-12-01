@@ -1,0 +1,96 @@
+{
+  "xml_sha256": "43eead1ee89ff34e2901734344f1910ac106f4eb4279e6c1f5da063fe68c5be9",
+  "mujoco": "3.12.0",
+  "torch": "2.11.0+cu130",
+  "reference": {
+    "clip": "Walk_Comfortable_005.npz",
+    "reference_sha256": "4e5ad912d8e2d05cd6179a028db1305e49f78ce7692c04bffb969f8513c58573",
+    "frames": [
+      768,
+      1537,
+      2305
+    ],
+    "source_xml_sha256": "155cd3c496170bfddb9487dac6005bffde04afb7f013b7130ee664196dbb7100",
+    "source_nq": 53,
+    "target_nq": 61,
+    "independent_joint_names": [
+      "hip_flexion_r",
+      "hip_adduction_r",
+      "hip_rotation_r",
+      "knee_angle_r",
+      "ankle_angle_r",
+      "subtalar_angle_r",
+      "mtp_angle_r",
+      "hip_flexion_l",
+      "hip_adduction_l",
+      "hip_rotation_l",
+      "knee_angle_l",
+      "ankle_angle_l",
+      "subtalar_angle_l",
+      "mtp_angle_l",
+      "lumbar_extension",
+      "lumbar_bending",
+      "lumbar_rotation",
+      "thorax_extension",
+      "thorax_bending",
+      "thorax_rotation",
+      "arm_flex_r",
+      "arm_add_r",
+      "arm_rot_r",
+      "elbow_flex_r",
+      "pro_sup_r",
+      "wrist_flex_r",
+      "wrist_dev_r",
+      "arm_flex_l",
+      "arm_add_l",
+      "arm_rot_l",
+      "elbow_flex_l",
+      "pro_sup_l",
+      "wrist_flex_l",
+      "wrist_dev_l",
+      "neck_flex",
+      "neck_add",
+      "neck_rot",
+      "head_flex",
+      "head_add",
+      "head_rot"
+    ],
+    "exact_root_poses_and_velocities": true,
+    "equality_checks": [
+      {
+        "max_polynomial_constraint_residual": 2.7755575615628914e-17,
+        "max_coupled_velocity_difference_vs_finite_difference": 2.872375080842371e-11
+      },
+      {
+        "max_polynomial_constraint_residual": 1.0842021724855044e-18,
+        "max_coupled_velocity_difference_vs_finite_difference": 6.048328504704159e-12
+      },
+      {
+        "max_polynomial_constraint_residual": 2.220446049250313e-16,
+        "max_coupled_velocity_difference_vs_finite_difference": 9.197122230464316e-12
+      }
+    ],
+    "source_reader_sha256": "4f3916b36bc60307a486979dac2f5fea3b89e750c3bc7498f47360017be7cc31"
+  },
+  "stock_ppo_class": "exo_terrain/RL/modules/actor_critic.py:ActorCritic",
+  "actor_module_sha256": "f0841a7a6091d8d2e497d6796d8238d20144036383d97d5c1e36ff4afec061e5",
+  "policy_seed": 20261202,
+  "stochastic_human_channels": 106,
+  "effective_muscles": 80,
+  "effective_upper_Nm": 26,
+  "legacy_80_action_rejected": true,
+  "test_observation": "archived retargeted qpos/qvel and fixed activation, used only for the interface check",
+  "distribution": "stock Gaussian on 106 latent coordinates; sigmoid for excitations, tanh times N\u00b7m limit for torques",
+  "latent_log_prob": 17.592500686645508,
+  "latent_entropy": -19.192520141601562,
+  "pseudo_device_test": {
+    "physical_actuators": 127,
+    "separate_device_motor": 1,
+    "isolated_device_force_Nm": 1.2,
+    "disabled_backups": 20,
+    "disabled_force_for_nonzero_command": 0,
+    "backup_or_device_probability_terms": 0
+  },
+  "optimizer_steps": 0,
+  "passed": true
+}

@@ -1,0 +1,52 @@
+{
+  "task_factory": "raj2015_walk.walking.make_model_task",
+  "task": "Walk.advance reward/termination and Walk.obs gait channels",
+  "model": "myoleg_actuators",
+  "xml_sha256": "43eead1ee89ff34e2901734344f1910ac106f4eb4279e6c1f5da063fe68c5be9",
+  "backend": "cpu",
+  "source_reference": "Walk_Comfortable_005.npz",
+  "seed": 7281,
+  "reset_frame": 221,
+  "task_observation_width": 446,
+  "muscle_channels": 80,
+  "upper_torque_channels": 26,
+  "installed_inactive_backups": 20,
+  "stochastic_terms": 106,
+  "horizon_control_steps": 3,
+  "physics_steps_per_control": 20,
+  "reward_control_cost": "unchanged original mean squared 80 excitations",
+  "policy": "untrained stock exo_terrain PPO ActorCritic, fixed random seed 38",
+  "update_steps": 0,
+  "trace": [
+    {
+      "time_s": 0.02000000000000001,
+      "reward": 3.178642511367798,
+      "terminated": false,
+      "truncated": false,
+      "peak_abs_upper_command_Nm": 56.733455657958984,
+      "native_solver_warning_count": 0
+    },
+    {
+      "time_s": 0.04000000000000003,
+      "reward": 2.861025333404541,
+      "terminated": false,
+      "truncated": false,
+      "peak_abs_upper_command_Nm": 53.85834217071533,
+      "native_solver_warning_count": 0
+    },
+    {
+      "time_s": 0.060000000000000046,
+      "reward": 2.6438794136047363,
+      "terminated": false,
+      "truncated": true,
+      "peak_abs_upper_command_Nm": 60.42501926422119,
+      "native_solver_warning_count": 0
+    }
+  ],
+  "overheight_negative_control": {
+    "terminated": true,
+    "truncated": false,
+    "reward": -1.382859230041504
+  },
+  "passed": true
+}

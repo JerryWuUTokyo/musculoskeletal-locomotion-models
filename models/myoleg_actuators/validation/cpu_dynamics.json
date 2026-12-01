@@ -1,0 +1,1236 @@
+{
+  "xml_sha256": "43eead1ee89ff34e2901734344f1910ac106f4eb4279e6c1f5da063fe68c5be9",
+  "mujoco": "3.12.0",
+  "dt_s": 0.001,
+  "tolerance_rule": "Per component atol + rtol * max(abs(a),abs(b)).",
+  "mirror_tolerances": {
+    "flight": {
+      "position_m": [
+        1e-08,
+        0
+      ],
+      "angle_rad": [
+        1e-07,
+        0
+      ],
+      "activation": [
+        1e-11,
+        1e-09
+      ],
+      "muscle_N": [
+        0.02,
+        1e-05
+      ],
+      "actuator_generalized": [
+        0.01,
+        1e-05
+      ],
+      "linear_accel_m_s2": [
+        0.0002,
+        1e-06
+      ],
+      "angular_accel_rad_s2": [
+        0.002,
+        1e-06
+      ],
+      "foot_load_N": [
+        0.05,
+        0.0001
+      ]
+    },
+    "with_contact": {
+      "position_m": [
+        2e-06,
+        0
+      ],
+      "angle_rad": [
+        5e-05,
+        0
+      ],
+      "activation": [
+        1e-11,
+        1e-09
+      ],
+      "muscle_N": [
+        0.02,
+        1e-05
+      ],
+      "actuator_generalized": [
+        0.01,
+        1e-05
+      ],
+      "linear_accel_m_s2": [
+        0.3,
+        0.002
+      ],
+      "angular_accel_rad_s2": [
+        3.0,
+        0.002
+      ],
+      "foot_load_N": [
+        0.75,
+        0.002
+      ]
+    }
+  },
+  "mirror": [
+    {
+      "case": "flight",
+      "seed": 2015,
+      "initial_RL_contacts": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "first_contact_steps": [
+        null,
+        null
+      ],
+      "coverage": true,
+      "roundtrip_max": 7.105427357601002e-15,
+      "errors": {
+        "position_m": {
+          "max_abs": 8.109116919619019e-10,
+          "max_tolerance_ratio": 0.0810911691961902,
+          "step": 20,
+          "object": "knee_angle_beta_translation2_l"
+        },
+        "linear_accel_m_s2": {
+          "max_abs": 1.140774896413177e-05,
+          "max_tolerance_ratio": 0.04949821485147131,
+          "step": 0,
+          "object": "knee_angle_beta_translation2_r"
+        },
+        "angle_rad": {
+          "max_abs": 5.0621887980051294e-08,
+          "max_tolerance_ratio": 0.5062188798005129,
+          "step": 20,
+          "object": "hip_rotation_l"
+        },
+        "angular_accel_rad_s2": {
+          "max_abs": 0.0006796347221893484,
+          "max_tolerance_ratio": 0.2789828709980044,
+          "step": 0,
+          "object": "hip_rotation_l"
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_tolerance_ratio": 0.0,
+          "step": 20
+        },
+        "muscle_N": {
+          "max_abs": 5.6957378461675034e-05,
+          "max_tolerance_ratio": 0.0026971769411107726,
+          "step": 15,
+          "object": "glmed3_l"
+        },
+        "actuator_generalized": {
+          "max_abs": 9.89973996183835e-05,
+          "max_tolerance_ratio": 0.004867486651351735,
+          "step": 20,
+          "object": "knee_angle_translation2_l"
+        },
+        "foot_load_N": {
+          "max_abs": 0.0,
+          "max_tolerance_ratio": 0.0,
+          "step": 20
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "flight",
+      "seed": 2354,
+      "initial_RL_contacts": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "first_contact_steps": [
+        null,
+        null
+      ],
+      "coverage": true,
+      "roundtrip_max": 7.105427357601002e-15,
+      "errors": {
+        "position_m": {
+          "max_abs": 7.536721351175668e-10,
+          "max_tolerance_ratio": 0.07536721351175668,
+          "step": 20,
+          "object": "knee_angle_beta_translation2_l"
+        },
+        "linear_accel_m_s2": {
+          "max_abs": 1.3695645655786848e-05,
+          "max_tolerance_ratio": 0.0591292982421768,
+          "step": 0,
+          "object": "knee_angle_beta_translation2_l"
+        },
+        "angle_rad": {
+          "max_abs": 3.566808822949574e-08,
+          "max_tolerance_ratio": 0.3566808822949574,
+          "step": 20,
+          "object": "hip_rotation_r"
+        },
+        "angular_accel_rad_s2": {
+          "max_abs": 0.0005336349913704908,
+          "max_tolerance_ratio": 0.19981269454243356,
+          "step": 0,
+          "object": "hip_rotation_l"
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_tolerance_ratio": 0.0,
+          "step": 20
+        },
+        "muscle_N": {
+          "max_abs": 5.872298515896546e-05,
+          "max_tolerance_ratio": 0.0027521210633845677,
+          "step": 11,
+          "object": "semimem_l"
+        },
+        "actuator_generalized": {
+          "max_abs": 9.420521882930188e-05,
+          "max_tolerance_ratio": 0.00422373831771153,
+          "step": 20,
+          "object": "knee_angle_beta_translation1_r"
+        },
+        "foot_load_N": {
+          "max_abs": 0.0,
+          "max_tolerance_ratio": 0.0,
+          "step": 20
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "right",
+      "seed": 2015,
+      "initial_RL_contacts": [
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "first_contact_steps": [
+        0,
+        0
+      ],
+      "coverage": true,
+      "roundtrip_max": 7.105427357601002e-15,
+      "errors": {
+        "position_m": {
+          "max_abs": 3.126716854179312e-10,
+          "max_tolerance_ratio": 0.0001563358427089656,
+          "step": 20,
+          "object": "knee_angle_translation2_l"
+        },
+        "linear_accel_m_s2": {
+          "max_abs": 3.1238970494840146e-06,
+          "max_tolerance_ratio": 1.0110220952000284e-05,
+          "step": 12,
+          "object": "knee_angle_translation2_l"
+        },
+        "angle_rad": {
+          "max_abs": 1.3927065556362805e-08,
+          "max_tolerance_ratio": 0.0002785413111272561,
+          "step": 20,
+          "object": "knee_angle_rotation3_r"
+        },
+        "angular_accel_rad_s2": {
+          "max_abs": 0.00018894620450282673,
+          "max_tolerance_ratio": 4.6728648621308875e-05,
+          "step": 0,
+          "object": "subtalar_angle_l"
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_tolerance_ratio": 0.0,
+          "step": 20
+        },
+        "muscle_N": {
+          "max_abs": 1.9489627618440863e-05,
+          "max_tolerance_ratio": 0.0008363815283641917,
+          "step": 8,
+          "object": "tibpost_l"
+        },
+        "actuator_generalized": {
+          "max_abs": 4.918073818771518e-05,
+          "max_tolerance_ratio": 0.0012282099557814636,
+          "step": 20,
+          "object": "knee_angle_translation1_l"
+        },
+        "foot_load_N": {
+          "max_abs": 8.393113657234608e-05,
+          "max_tolerance_ratio": 7.407794186409936e-05,
+          "step": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "right",
+      "seed": 2354,
+      "initial_RL_contacts": [
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "first_contact_steps": [
+        0,
+        0
+      ],
+      "coverage": true,
+      "roundtrip_max": 7.105427357601002e-15,
+      "errors": {
+        "position_m": {
+          "max_abs": 2.8484886801724563e-10,
+          "max_tolerance_ratio": 0.0001424244340086228,
+          "step": 20,
+          "object": "knee_angle_translation2_l"
+        },
+        "linear_accel_m_s2": {
+          "max_abs": 3.587709091590341e-06,
+          "max_tolerance_ratio": 1.0392412782918643e-05,
+          "step": 0,
+          "object": "knee_angle_beta_translation2_l"
+        },
+        "angle_rad": {
+          "max_abs": 1.4603155823467162e-08,
+          "max_tolerance_ratio": 0.00029206311646934324,
+          "step": 20,
+          "object": "knee_angle_rotation3_r"
+        },
+        "angular_accel_rad_s2": {
+          "max_abs": 0.00012366768984861665,
+          "max_tolerance_ratio": 4.031850090928217e-05,
+          "step": 6,
+          "object": "knee_angle_rotation3_r"
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_tolerance_ratio": 0.0,
+          "step": 20
+        },
+        "muscle_N": {
+          "max_abs": 2.7501484282765887e-05,
+          "max_tolerance_ratio": 0.0007510467075422205,
+          "step": 20,
+          "object": "vaslat_r"
+        },
+        "actuator_generalized": {
+          "max_abs": 5.016110299038701e-05,
+          "max_tolerance_ratio": 0.0011614093919224142,
+          "step": 20,
+          "object": "knee_angle_translation1_l"
+        },
+        "foot_load_N": {
+          "max_abs": 9.514564840173989e-05,
+          "max_tolerance_ratio": 9.430423882526334e-05,
+          "step": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "left",
+      "seed": 2015,
+      "initial_RL_contacts": [
+        [
+          false,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "first_contact_steps": [
+        0,
+        0
+      ],
+      "coverage": true,
+      "roundtrip_max": 7.105427357601002e-15,
+      "errors": {
+        "position_m": {
+          "max_abs": 3.787759046301395e-10,
+          "max_tolerance_ratio": 0.00018938795231506975,
+          "step": 20,
+          "object": "knee_angle_translation1_l"
+        },
+        "linear_accel_m_s2": {
+          "max_abs": 2.8495048667309675e-06,
+          "max_tolerance_ratio": 9.292349812816462e-06,
+          "step": 18,
+          "object": "knee_angle_translation1_l"
+        },
+        "angle_rad": {
+          "max_abs": 8.535548240429236e-09,
+          "max_tolerance_ratio": 0.00017071096480858472,
+          "step": 20,
+          "object": "knee_angle_rotation3_l"
+        },
+        "angular_accel_rad_s2": {
+          "max_abs": 0.00010090795313999479,
+          "max_tolerance_ratio": 2.711329582264235e-05,
+          "step": 0,
+          "object": "subtalar_angle_r"
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_tolerance_ratio": 0.0,
+          "step": 20
+        },
+        "muscle_N": {
+          "max_abs": 1.980981295446327e-05,
+          "max_tolerance_ratio": 0.0008755591683445364,
+          "step": 9,
+          "object": "bflh_l"
+        },
+        "actuator_generalized": {
+          "max_abs": 4.195871701995202e-05,
+          "max_tolerance_ratio": 0.002485254668375244,
+          "step": 17,
+          "object": "knee_angle_translation1_l"
+        },
+        "foot_load_N": {
+          "max_abs": 8.239426250611359e-05,
+          "max_tolerance_ratio": 6.657471417278444e-05,
+          "step": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "left",
+      "seed": 2354,
+      "initial_RL_contacts": [
+        [
+          false,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "first_contact_steps": [
+        0,
+        0
+      ],
+      "coverage": true,
+      "roundtrip_max": 7.105427357601002e-15,
+      "errors": {
+        "position_m": {
+          "max_abs": 3.8767054811881586e-10,
+          "max_tolerance_ratio": 0.00019383527405940793,
+          "step": 20,
+          "object": "knee_angle_translation1_l"
+        },
+        "linear_accel_m_s2": {
+          "max_abs": 2.576408951071585e-06,
+          "max_tolerance_ratio": 7.944154237575291e-06,
+          "step": 10,
+          "object": "knee_angle_translation1_l"
+        },
+        "angle_rad": {
+          "max_abs": 1.7936231305748507e-08,
+          "max_tolerance_ratio": 0.00035872462611497014,
+          "step": 20,
+          "object": "knee_angle_rotation3_l"
+        },
+        "angular_accel_rad_s2": {
+          "max_abs": 0.00014297066493185184,
+          "max_tolerance_ratio": 4.644817113179173e-05,
+          "step": 7,
+          "object": "knee_angle_rotation3_l"
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_tolerance_ratio": 0.0,
+          "step": 20
+        },
+        "muscle_N": {
+          "max_abs": 3.0301308754587808e-05,
+          "max_tolerance_ratio": 0.001326639361210592,
+          "step": 4,
+          "object": "bflh_l"
+        },
+        "actuator_generalized": {
+          "max_abs": 4.0537231598136714e-05,
+          "max_tolerance_ratio": 0.0016735026692748251,
+          "step": 20,
+          "object": "knee_angle_translation1_r"
+        },
+        "foot_load_N": {
+          "max_abs": 5.4451066063165854e-05,
+          "max_tolerance_ratio": 5.0331355839512224e-05,
+          "step": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "double",
+      "seed": 2015,
+      "initial_RL_contacts": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "first_contact_steps": [
+        0,
+        0
+      ],
+      "coverage": true,
+      "roundtrip_max": 7.105427357601002e-15,
+      "errors": {
+        "position_m": {
+          "max_abs": 2.840289996876603e-10,
+          "max_tolerance_ratio": 0.00014201449984383016,
+          "step": 20,
+          "object": "knee_angle_translation1_l"
+        },
+        "linear_accel_m_s2": {
+          "max_abs": 3.266749889263565e-06,
+          "max_tolerance_ratio": 9.513037090837685e-06,
+          "step": 0,
+          "object": "knee_angle_beta_translation2_l"
+        },
+        "angle_rad": {
+          "max_abs": 8.325027167632726e-09,
+          "max_tolerance_ratio": 0.00016650054335265452,
+          "step": 20,
+          "object": "subtalar_angle_l"
+        },
+        "angular_accel_rad_s2": {
+          "max_abs": 0.00016242033245816856,
+          "max_tolerance_ratio": 3.9588943119248796e-05,
+          "step": 0,
+          "object": "subtalar_angle_l"
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_tolerance_ratio": 0.0,
+          "step": 20
+        },
+        "muscle_N": {
+          "max_abs": 1.6270010917196487e-05,
+          "max_tolerance_ratio": 0.0006992962270301148,
+          "step": 8,
+          "object": "tibpost_l"
+        },
+        "actuator_generalized": {
+          "max_abs": 4.4859686568088364e-05,
+          "max_tolerance_ratio": 0.001065947541299756,
+          "step": 20,
+          "object": "knee_angle_translation1_l"
+        },
+        "foot_load_N": {
+          "max_abs": 8.869532175026507e-05,
+          "max_tolerance_ratio": 7.81564602561806e-05,
+          "step": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "double",
+      "seed": 2354,
+      "initial_RL_contacts": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "first_contact_steps": [
+        0,
+        0
+      ],
+      "coverage": true,
+      "roundtrip_max": 7.105427357601002e-15,
+      "errors": {
+        "position_m": {
+          "max_abs": 2.5073078270716753e-10,
+          "max_tolerance_ratio": 0.00012536539135358377,
+          "step": 20,
+          "object": "knee_angle_translation2_l"
+        },
+        "linear_accel_m_s2": {
+          "max_abs": 3.883801127813058e-06,
+          "max_tolerance_ratio": 1.1397713166818407e-05,
+          "step": 0,
+          "object": "knee_angle_beta_translation2_l"
+        },
+        "angle_rad": {
+          "max_abs": 5.8779876643128e-09,
+          "max_tolerance_ratio": 0.00011755975328625601,
+          "step": 20,
+          "object": "subtalar_angle_r"
+        },
+        "angular_accel_rad_s2": {
+          "max_abs": 9.67107468454742e-05,
+          "max_tolerance_ratio": 2.4450467574363926e-05,
+          "step": 0,
+          "object": "knee_angle_l"
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_tolerance_ratio": 0.0,
+          "step": 20
+        },
+        "muscle_N": {
+          "max_abs": 1.3272382830109564e-05,
+          "max_tolerance_ratio": 0.0005392023670725578,
+          "step": 9,
+          "object": "semimem_l"
+        },
+        "actuator_generalized": {
+          "max_abs": 4.380085238153697e-05,
+          "max_tolerance_ratio": 0.0009966020568356014,
+          "step": 20,
+          "object": "knee_angle_translation1_l"
+        },
+        "foot_load_N": {
+          "max_abs": 0.00010052735373733412,
+          "max_tolerance_ratio": 9.94120405597611e-05,
+          "step": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "touchdown",
+      "seed": 2015,
+      "initial_RL_contacts": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "first_contact_steps": [
+        5,
+        5
+      ],
+      "coverage": true,
+      "roundtrip_max": 7.105427357601002e-15,
+      "errors": {
+        "position_m": {
+          "max_abs": 3.765722247917047e-10,
+          "max_tolerance_ratio": 0.00018828611239585236,
+          "step": 20,
+          "object": "root"
+        },
+        "linear_accel_m_s2": {
+          "max_abs": 1.1407748683467389e-05,
+          "max_tolerance_ratio": 3.160603501936931e-05,
+          "step": 0,
+          "object": "knee_angle_beta_translation2_r"
+        },
+        "angle_rad": {
+          "max_abs": 1.7212839698715898e-08,
+          "max_tolerance_ratio": 0.00034425679397431797,
+          "step": 20,
+          "object": "hip_rotation_l"
+        },
+        "angular_accel_rad_s2": {
+          "max_abs": 0.0006796347198587682,
+          "max_tolerance_ratio": 0.0001755149513547705,
+          "step": 0,
+          "object": "hip_rotation_l"
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_tolerance_ratio": 0.0,
+          "step": 20
+        },
+        "muscle_N": {
+          "max_abs": 4.208295558782993e-05,
+          "max_tolerance_ratio": 0.0016693570137178905,
+          "step": 5,
+          "object": "vaslat_l"
+        },
+        "actuator_generalized": {
+          "max_abs": 6.873279767205531e-05,
+          "max_tolerance_ratio": 0.002561791972664508,
+          "step": 6,
+          "object": "knee_angle_beta_translation1_l"
+        },
+        "foot_load_N": {
+          "max_abs": 7.634430642156076e-05,
+          "max_tolerance_ratio": 5.499817547582258e-05,
+          "step": 13
+        }
+      },
+      "passed": true
+    },
+    {
+      "case": "touchdown",
+      "seed": 2354,
+      "initial_RL_contacts": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "first_contact_steps": [
+        4,
+        4
+      ],
+      "coverage": true,
+      "roundtrip_max": 7.105427357601002e-15,
+      "errors": {
+        "position_m": {
+          "max_abs": 3.366027005735628e-10,
+          "max_tolerance_ratio": 0.0001683013502867814,
+          "step": 15,
+          "object": "knee_angle_beta_translation2_l"
+        },
+        "linear_accel_m_s2": {
+          "max_abs": 1.3695645996847361e-05,
+          "max_tolerance_ratio": 3.770371111611967e-05,
+          "step": 0,
+          "object": "knee_angle_beta_translation2_l"
+        },
+        "angle_rad": {
+          "max_abs": 5.481211873270553e-09,
+          "max_tolerance_ratio": 0.00010962423746541106,
+          "step": 17,
+          "object": "knee_angle_l"
+        },
+        "angular_accel_rad_s2": {
+          "max_abs": 0.0005336349927347328,
+          "max_tolerance_ratio": 0.00012911159898532947,
+          "step": 0,
+          "object": "hip_rotation_l"
+        },
+        "activation": {
+          "max_abs": 0.0,
+          "max_tolerance_ratio": 0.0,
+          "step": 20
+        },
+        "muscle_N": {
+          "max_abs": 4.461669095690013e-05,
+          "max_tolerance_ratio": 0.0016318346294870456,
+          "step": 4,
+          "object": "semimem_l"
+        },
+        "actuator_generalized": {
+          "max_abs": 5.154002019480686e-05,
+          "max_tolerance_ratio": 0.002137325436482447,
+          "step": 6,
+          "object": "knee_angle_translation2_l"
+        },
+        "foot_load_N": {
+          "max_abs": 6.300237737377756e-05,
+          "max_tolerance_ratio": 4.737686876251779e-05,
+          "step": 13
+        }
+      },
+      "passed": true
+    }
+  ],
+  "disabled_equivalence": {
+    "compiled_field_max_abs": {
+      "body_parentid": 0.0,
+      "body_mass": 0.0,
+      "body_inertia": 0.0,
+      "body_ipos": 0.0,
+      "body_iquat": 0.0,
+      "body_pos": 0.0,
+      "body_quat": 0.0,
+      "body_gravcomp": 0.0,
+      "dof_armature": 0.0,
+      "dof_damping": 0.0,
+      "dof_frictionloss": 0.0,
+      "jnt_range": 0.0,
+      "jnt_stiffness": 0.0,
+      "jnt_actfrcrange": 0.0,
+      "jnt_actfrclimited": 0.0,
+      "eq_type": 0.0,
+      "eq_obj1id": 0.0,
+      "eq_obj2id": 0.0,
+      "eq_data": 0.0,
+      "eq_solimp": 0.0,
+      "eq_solref": 0.0,
+      "geom_size": 0.0,
+      "geom_pos": 0.0,
+      "geom_quat": 0.0,
+      "geom_friction": 0.0,
+      "qpos0": 0.0,
+      "tendon_stiffness": 0.0,
+      "tendon_damping": 0.0,
+      "actuator_ctrlrange": 0.0,
+      "actuator_forcerange": 0.0,
+      "actuator_gaintype": 0.0,
+      "actuator_gainprm": 0.0,
+      "actuator_biasprm": 0.0,
+      "actuator_dyntype": 0.0,
+      "actuator_dynprm": 0.0,
+      "actuator_gear": 0.0,
+      "actuator_lengthrange": 0.0,
+      "actuator_trnid": 0.0
+    },
+    "counts": {
+      "nbody": [
+        28,
+        28
+      ],
+      "njnt": [
+        55,
+        55
+      ],
+      "nq": [
+        61,
+        61
+      ],
+      "nv": [
+        60,
+        60
+      ],
+      "na": [
+        80,
+        80
+      ],
+      "ngeom": [
+        95,
+        95
+      ],
+      "ntendon": [
+        80,
+        80
+      ],
+      "neq": [
+        14,
+        14
+      ],
+      "nu": [
+        106,
+        126
+      ]
+    },
+    "cases": [
+      {
+        "case": "flight",
+        "steps": 40,
+        "max_abs": {
+          "M": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0,
+          "act": 0.0,
+          "qfrc_actuator": 0.0,
+          "qfrc_passive": 0.0,
+          "qfrc_bias": 0.0,
+          "qfrc_constraint": 0.0,
+          "qacc": 0.0,
+          "actuator_force": 0.0,
+          "backup_force": 0.0
+        }
+      },
+      {
+        "case": "double",
+        "steps": 40,
+        "max_abs": {
+          "M": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0,
+          "act": 0.0,
+          "qfrc_actuator": 0.0,
+          "qfrc_passive": 0.0,
+          "qfrc_bias": 0.0,
+          "qfrc_constraint": 0.0,
+          "qacc": 0.0,
+          "actuator_force": 0.0,
+          "backup_force": 0.0
+        }
+      },
+      {
+        "case": "touchdown",
+        "steps": 40,
+        "max_abs": {
+          "M": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0,
+          "act": 0.0,
+          "qfrc_actuator": 0.0,
+          "qfrc_passive": 0.0,
+          "qfrc_bias": 0.0,
+          "qfrc_constraint": 0.0,
+          "qacc": 0.0,
+          "actuator_force": 0.0,
+          "backup_force": 0.0
+        }
+      }
+    ],
+    "atol": 1e-09,
+    "passed": true
+  },
+  "direct_motors": {
+    "cases": [
+      {
+        "name": "lumbar_extension",
+        "limits_Nm": [
+          -160.0,
+          160.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "lumbar_bending",
+        "limits_Nm": [
+          -120.0,
+          120.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "lumbar_rotation",
+        "limits_Nm": [
+          -80.0,
+          80.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "thorax_extension",
+        "limits_Nm": [
+          -80.0,
+          80.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "thorax_bending",
+        "limits_Nm": [
+          -80.0,
+          80.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "thorax_rotation",
+        "limits_Nm": [
+          -40.0,
+          40.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "arm_flex_r",
+        "limits_Nm": [
+          -80.0,
+          80.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "arm_add_r",
+        "limits_Nm": [
+          -80.0,
+          80.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "arm_rot_r",
+        "limits_Nm": [
+          -50.0,
+          50.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "elbow_flex_r",
+        "limits_Nm": [
+          -40.0,
+          40.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "pro_sup_r",
+        "limits_Nm": [
+          -20.0,
+          20.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "wrist_flex_r",
+        "limits_Nm": [
+          -15.0,
+          15.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "wrist_dev_r",
+        "limits_Nm": [
+          -10.0,
+          10.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "arm_flex_l",
+        "limits_Nm": [
+          -80.0,
+          80.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "arm_add_l",
+        "limits_Nm": [
+          -80.0,
+          80.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "arm_rot_l",
+        "limits_Nm": [
+          -50.0,
+          50.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "elbow_flex_l",
+        "limits_Nm": [
+          -40.0,
+          40.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "pro_sup_l",
+        "limits_Nm": [
+          -20.0,
+          20.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "wrist_flex_l",
+        "limits_Nm": [
+          -15.0,
+          15.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "wrist_dev_l",
+        "limits_Nm": [
+          -10.0,
+          10.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "neck_flex",
+        "limits_Nm": [
+          -50.0,
+          50.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "neck_add",
+        "limits_Nm": [
+          -30.0,
+          30.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "neck_rot",
+        "limits_Nm": [
+          -30.0,
+          30.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "head_flex",
+        "limits_Nm": [
+          -30.0,
+          30.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "head_add",
+        "limits_Nm": [
+          -20.0,
+          20.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      },
+      {
+        "name": "head_rot",
+        "limits_Nm": [
+          -20.0,
+          20.0
+        ],
+        "max_abs_error_Nm": 0.0,
+        "cross_talk_max_abs": 0.0
+      }
+    ],
+    "passed": true
+  },
+  "enabled_reserves": {
+    "probes": [
+      {
+        "name": "reserve_hip_flexion_r",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_hip_adduction_r",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_hip_rotation_r",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_knee_angle_r",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_ankle_angle_r",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_subtalar_angle_r",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_mtp_angle_r",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_hip_flexion_l",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_hip_adduction_l",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_hip_rotation_l",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_knee_angle_l",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_ankle_angle_l",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_subtalar_angle_l",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_mtp_angle_l",
+        "max_error": 0.0
+      },
+      {
+        "name": "reserve_lumbar_extension",
+        "max_error": 0.0
+      },
+      {
+        "name": "residual_fx",
+        "max_error": 0.0
+      },
+      {
+        "name": "residual_fy",
+        "max_error": 0.0
+      },
+      {
+        "name": "residual_fz",
+        "max_error": 0.0
+      },
+      {
+        "name": "residual_tx",
+        "max_error": 0.0
+      },
+      {
+        "name": "residual_ty",
+        "max_error": 0.0
+      },
+      {
+        "name": "residual_tz",
+        "max_error": 0.0
+      }
+    ],
+    "shared_lumbar_limit_errors_Nm": [
+      0.0,
+      0.0
+    ],
+    "passed": true
+  },
+  "passed": true
+}

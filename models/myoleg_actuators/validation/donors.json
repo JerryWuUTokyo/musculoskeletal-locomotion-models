@@ -1,0 +1,661 @@
+{
+  "passed": true,
+  "mujoco": "3.12.0",
+  "source_commits": {
+    "myosim": "5cd36ee4d823bced6cbd7c02424458ed0fefb2b2",
+    "mfg_release": "98e824e2b410486f9be32af046efe577bf7ad9b0",
+    "mfg_mesh": "f1f54a8c697c4d61da7e90100a9f4225108dff0b"
+  },
+  "xml_sha256": "43eead1ee89ff34e2901734344f1910ac106f4eb4279e6c1f5da063fe68c5be9",
+  "official_lower_bodies": [
+    "pelvis",
+    "femur_r",
+    "tibia_r",
+    "talus_r",
+    "calcn_r",
+    "toes_r",
+    "patella_r",
+    "femur_l",
+    "tibia_l",
+    "talus_l",
+    "calcn_l",
+    "toes_l",
+    "patella_l"
+  ],
+  "mfg_upper_bodies": [
+    "lumbar",
+    "thorax",
+    "scapula_r",
+    "humerus_r",
+    "ulna_r",
+    "radius_r",
+    "hand_r",
+    "scapula_l",
+    "humerus_l",
+    "ulna_l",
+    "radius_l",
+    "hand_l",
+    "neck",
+    "head"
+  ],
+  "mass_kg": {
+    "official_complete": 74.97515581398694,
+    "official_lower": 37.822687334945044,
+    "replaced_scaffold": 37.1524684790419,
+    "mfg_upper": 37.385,
+    "hybrid": 75.20768733494504
+  },
+  "unprojected_qpos0_com_world_m": [
+    -0.07299101664155662,
+    0.0,
+    0.9364283980002126
+  ],
+  "solver": {
+    "dt_s": 0.001,
+    "integrator": 3,
+    "cone": 1,
+    "impratio": 5.0
+  },
+  "tests": {
+    "lower_structure": {
+      "body_mass": {
+        "objects": 13,
+        "max_abs": 0.0,
+        "object": "pelvis",
+        "atol": 1e-11
+      },
+      "body_ipos": {
+        "objects": 13,
+        "max_abs": 0.0,
+        "object": "pelvis",
+        "atol": 1e-11
+      },
+      "inertia_tensor_kg_m2": {
+        "objects": 13,
+        "max_abs": 0.0,
+        "object": "pelvis",
+        "atol": 1e-11
+      },
+      "body_pos_m": {
+        "objects": 12,
+        "max_abs": 0.0,
+        "object": "femur_r",
+        "atol": 1e-11
+      },
+      "body_rotation": {
+        "objects": 12,
+        "max_abs": 0.0,
+        "object": "femur_r",
+        "atol": 1e-11
+      },
+      "joint_type": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "joint_axis": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "joint_pos": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "joint_limited": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "joint_range": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "joint_stiffness": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "joint_qpos0": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "joint_qpos_spring": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "joint_solref": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "joint_solimp": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "jnt_actfrclimited": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "jnt_actfrcrange": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "dof_armature": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "dof_damping": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "dof_frictionloss": {
+        "objects": 28,
+        "max_abs": 0.0,
+        "object": "hip_flexion_r",
+        "atol": 1e-11
+      },
+      "geom_type": {
+        "objects": 76,
+        "max_abs": 0.0,
+        "object": "pelvis_col_r",
+        "atol": 1e-11
+      },
+      "geom_size": {
+        "objects": 76,
+        "max_abs": 0.0,
+        "object": "pelvis_col_r",
+        "atol": 1e-11
+      },
+      "geom_pos": {
+        "objects": 76,
+        "max_abs": 0.0,
+        "object": "pelvis_col_r",
+        "atol": 1e-11
+      },
+      "geom_friction": {
+        "objects": 76,
+        "max_abs": 0.0,
+        "object": "pelvis_col_r",
+        "atol": 1e-11
+      },
+      "geom_margin": {
+        "objects": 76,
+        "max_abs": 0.0,
+        "object": "pelvis_col_r",
+        "atol": 1e-11
+      },
+      "geom_conaffinity": {
+        "objects": 76,
+        "max_abs": 0.0,
+        "object": "pelvis_col_r",
+        "atol": 1e-11
+      },
+      "geom_contype": {
+        "objects": 76,
+        "max_abs": 0.0,
+        "object": "pelvis_col_r",
+        "atol": 1e-11
+      },
+      "geom_condim": {
+        "objects": 76,
+        "max_abs": 0.0,
+        "object": "pelvis_col_r",
+        "atol": 1e-11
+      },
+      "geom_solref": {
+        "objects": 76,
+        "max_abs": 0.0,
+        "object": "pelvis_col_r",
+        "atol": 1e-11
+      },
+      "geom_solimp": {
+        "objects": 76,
+        "max_abs": 0.0,
+        "object": "pelvis_col_r",
+        "atol": 1e-11
+      },
+      "geom_rotation": {
+        "objects": 76,
+        "max_abs": 0.0,
+        "object": "pelvis_col_r",
+        "atol": 1e-11
+      },
+      "site_pos": {
+        "objects": 381,
+        "max_abs": 0.0,
+        "object": "pelvis",
+        "atol": 1e-11
+      },
+      "site_rotation": {
+        "objects": 381,
+        "max_abs": 0.0,
+        "object": "pelvis",
+        "atol": 1e-11
+      },
+      "sensor_type": {
+        "objects": 4,
+        "max_abs": 0.0,
+        "object": "r_foot",
+        "atol": 1e-11
+      },
+      "sensor_dim": {
+        "objects": 4,
+        "max_abs": 0.0,
+        "object": "r_foot",
+        "atol": 1e-11
+      },
+      "sensor_cutoff": {
+        "objects": 4,
+        "max_abs": 0.0,
+        "object": "r_foot",
+        "atol": 1e-11
+      },
+      "sensor_noise": {
+        "objects": 4,
+        "max_abs": 0.0,
+        "object": "r_foot",
+        "atol": 1e-11
+      },
+      "muscle_dyntype": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r",
+        "atol": 1e-11
+      },
+      "muscle_gaintype": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r",
+        "atol": 1e-11
+      },
+      "muscle_biastype": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r",
+        "atol": 1e-11
+      },
+      "muscle_dynprm": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r",
+        "atol": 1e-11
+      },
+      "muscle_gainprm": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r",
+        "atol": 1e-11
+      },
+      "muscle_biasprm": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r",
+        "atol": 1e-11
+      },
+      "muscle_lengthrange": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r",
+        "atol": 1e-11
+      },
+      "muscle_trntype": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r",
+        "atol": 1e-11
+      },
+      "muscle_ctrllimited": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r",
+        "atol": 1e-11
+      },
+      "muscle_ctrlrange": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r",
+        "atol": 1e-11
+      },
+      "muscle_forcelimited": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r",
+        "atol": 1e-11
+      },
+      "muscle_forcerange": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r",
+        "atol": 1e-11
+      },
+      "muscle_gear": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r",
+        "atol": 1e-11
+      },
+      "tendon_lengthspring": {
+        "objects": 80,
+        "max_abs": 0.0,
+        "object": "addbrev_r_tendon",
+        "atol": 1e-11
+      },
+      "equality_type": {
+        "objects": 14,
+        "max_abs": 0.0,
+        "object": "knee_angle_translation2_constraint_r",
+        "atol": 1e-11
+      },
+      "equality_active0": {
+        "objects": 14,
+        "max_abs": 0.0,
+        "object": "knee_angle_translation2_constraint_r",
+        "atol": 1e-11
+      },
+      "equality_solimp": {
+        "objects": 14,
+        "max_abs": 0.0,
+        "object": "knee_angle_translation2_constraint_r",
+        "atol": 1e-11
+      },
+      "equality_solref": {
+        "objects": 14,
+        "max_abs": 0.0,
+        "object": "knee_angle_translation2_constraint_r",
+        "atol": 1e-11
+      },
+      "equality_data": {
+        "objects": 14,
+        "max_abs": 0.0,
+        "object": "knee_angle_translation2_constraint_r",
+        "atol": 1e-11
+      },
+      "collision_pair": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "femur1_col_l/femur1_col_r",
+        "atol": 1e-11
+      }
+    },
+    "upper_structure": {
+      "body_mass": {
+        "objects": 14,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "body_ipos": {
+        "objects": 14,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "inertia_tensor_kg_m2": {
+        "objects": 14,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "body_pos_m": {
+        "objects": 14,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "body_rotation": {
+        "objects": 14,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "joint_type": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "joint_axis": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "joint_pos": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "joint_limited": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "joint_range": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "joint_stiffness": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "joint_qpos0": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "joint_qpos_spring": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "joint_solref": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "joint_solimp": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "jnt_actfrclimited": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "jnt_actfrcrange": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "dof_armature": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "dof_damping": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "dof_frictionloss": {
+        "objects": 26,
+        "max_abs": 0.0,
+        "object": "lumbar_extension",
+        "atol": 1e-11
+      },
+      "geom_type": {
+        "objects": 18,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "geom_size": {
+        "objects": 18,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "geom_pos": {
+        "objects": 18,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "geom_friction": {
+        "objects": 18,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "geom_margin": {
+        "objects": 18,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "geom_conaffinity": {
+        "objects": 18,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "geom_contype": {
+        "objects": 18,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "geom_condim": {
+        "objects": 18,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "geom_solref": {
+        "objects": 18,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "geom_solimp": {
+        "objects": 18,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "geom_rotation": {
+        "objects": 18,
+        "max_abs": 0.0,
+        "object": "lumbar",
+        "atol": 1e-11
+      },
+      "site_pos": {
+        "objects": 10,
+        "max_abs": 0.0,
+        "object": "lumbar_sensor",
+        "atol": 1e-11
+      },
+      "site_rotation": {
+        "objects": 10,
+        "max_abs": 0.0,
+        "object": "lumbar_sensor",
+        "atol": 1e-11
+      },
+      "sensor_type": {
+        "objects": 20,
+        "max_abs": 0.0,
+        "object": "lumbar_vel_sensor",
+        "atol": 1e-11
+      },
+      "sensor_dim": {
+        "objects": 20,
+        "max_abs": 0.0,
+        "object": "lumbar_vel_sensor",
+        "atol": 1e-11
+      },
+      "sensor_cutoff": {
+        "objects": 20,
+        "max_abs": 0.0,
+        "object": "lumbar_vel_sensor",
+        "atol": 1e-11
+      },
+      "sensor_noise": {
+        "objects": 20,
+        "max_abs": 0.0,
+        "object": "lumbar_vel_sensor",
+        "atol": 1e-11
+      }
+    },
+    "lower_response_24_poses": {
+      "length_m": {
+        "objects": 24,
+        "max_abs": 7.466249840604178e-15,
+        "object": "sample_1",
+        "atol": 1e-11
+      },
+      "velocity_m_s": {
+        "objects": 24,
+        "max_abs": 2.0036056147532122e-16,
+        "object": "sample_21",
+        "atol": 1e-11
+      },
+      "moment_row": {
+        "objects": 24,
+        "max_abs": 1.7236212457305555e-14,
+        "object": "sample_9",
+        "atol": 1e-11
+      },
+      "passive_N": {
+        "objects": 24,
+        "max_abs": 1.261923898709938e-11,
+        "object": "sample_19",
+        "atol": 1e-08
+      },
+      "active_plus_passive_N": {
+        "objects": 24,
+        "max_abs": 5.95719029661268e-11,
+        "object": "sample_17",
+        "atol": 1e-08
+      }
+    }
+  }
+}

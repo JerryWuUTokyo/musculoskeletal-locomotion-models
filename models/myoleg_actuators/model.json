@@ -1,0 +1,99 @@
+{
+  "id": "myoleg_actuators",
+  "format": "MuJoCo MJCF",
+  "mjcf": "mjcf/myoleg_actuators.xml",
+  "sources": {
+    "myosim": {
+      "github": "MyoHub/myo_sim",
+      "tag": "v0.2.5",
+      "revision": "5cd36ee4d823bced6cbd7c02424458ed0fefb2b2",
+      "directory": "myo_sim/models",
+      "license": "Apache-2.0",
+      "files": {
+        "leg/assets/myolegs_assets.xml": "b071b9fea4ffba1e0158f94e9818da750aee3b5b2b3b71d94631139f6f7ba6e7",
+        "leg/assets/myolegs_chain.xml": "da7c4a13eec2abfedc683210972ea423d630461a56909bee2884e181e1bf1d97",
+        "leg/assets/myolegs_tendon.xml": "39cd1bb641bd046148d60cf57dea88900086a24fa37ff127803da0872a7bee13",
+        "leg/assets/myolegs_muscle.xml": "b998653f78e5ec8e932a7ff6a769a9d4a727cf68918da547c7e7ec4b155e1ef4",
+        "contacts/myolegs_contacts.xml": "e10cc5e5a7426ff0eed97bcae1a370f9eb74c5a2d2f516ec50da189046ea624d",
+        "sensors/myolegs_sensors.xml": "dc736c35e90392c7fab41a973c38a1c378b785bdc0cd16b2ec12c1886924d7c9",
+        "meshes/r_pelvis.stl": "6eb7bbe904ce85566fc6afcde0935eda11ae12da341965616c7c798c9b2d7ee4",
+        "meshes/l_pelvis.stl": "6998661b30f05288f018ca3e4934ae45560b1fd62f638f339fcf4881aa16c1a4",
+        "meshes/r_femur.stl": "7d6e76a58e964551824169d89ae4b6142617f947bfdbc4ee0a4328040acf9f63",
+        "meshes/r_tibia.stl": "7c016de88550dab6bb33d3060ba7aa42b061ca78c5224b7d92a4c766f25ca15f",
+        "meshes/r_fibula.stl": "2cb0f77671c5421abdec1643aab77b41af2c2b5a8eff49845b098b2393443354",
+        "meshes/r_talus.stl": "96202bdab4836e8fede82d3897b4b1bbc6f1afd6fc77e87b8bb444212df2ae90",
+        "meshes/r_foot.stl": "e95cf6418432ea49488790364588246202b7ce54d6827bef49ac3406733d9f4f",
+        "meshes/r_bofoot.stl": "39dae011e441c0018cba4a00664d4076f0bb8f86f73522567275ececf6f78db5",
+        "meshes/r_patella.stl": "6a08e1e74354c65940bfd00ba343823e65eece2ebf10d9bf66c0429e83588128",
+        "meshes/l_femur.stl": "d72e3bc4c1d0bbf76e189d50cd0594e3275169d1b2bf48370cb07d3d2a1a848d",
+        "meshes/l_tibia.stl": "0b4392cf63f523dba4fa0d9fdd62cf2bf0b464eaeaad320103d33534fc9e5b60",
+        "meshes/l_fibula.stl": "1b31ecc2af2935d3602f977af1787c55551a2179d38a44bb015005698a1e1bae",
+        "meshes/l_talus.stl": "45cff977c3cf0e2da78832366630f662f20526a5c5ad4f753c268a58b10b3a6a",
+        "meshes/l_foot.stl": "4cb976c3d03dc47cbee8786999a572f580044976e149c1bdeffe27666a0e42f7",
+        "meshes/l_bofoot.stl": "e3cc26950da6a22ac921e937740408bba43193f1c422810716435a4dd39a0ad1",
+        "meshes/l_patella.stl": "1cd80b37a1ba01dd6c135273e7e85a14733c9940905aaa72ce001fc164659440"
+      },
+      "comparison_api_files_sha256": {
+        "__init__.py": "3f31d552d7a1699423b24c4089868446adb4d5269e16b73b0387c76b14c9c4ef",
+        "build/compose.py": "a6f7f5d929ec4db38c2d0f5e3e2db51b2211eb7dc2e0b911835b416c07b50388",
+        "build/utils.py": "f5b82c71b5040e951fd4a33a0c0ee247429bc1b5225d965fb330c0d298945c15",
+        "build/keyframes.py": "7b113da8bc09070ae8b8f307d733aed29b2d3ff733a51552cefa9075861444ab"
+      }
+    },
+    "mfg_release": {
+      "model": "mfg-v11.01",
+      "revision": "98e824e2b410486f9be32af046efe577bf7ad9b0",
+      "xml_sha256": "db2578ad9053d99542e5de8a36d13dba990c76ca26c77fce7ee9a83408a24e0f"
+    },
+    "mfg_mesh": {
+      "github": "jsy0323/exo_terrain",
+      "revision": "f1f54a8c697c4d61da7e90100a9f4225108dff0b",
+      "directory": "Env/MFG_Musculoskelet_V11",
+      "license": "MIT",
+      "files": {
+        "Raj_fullbody_mesh_V11.xml": "6da8d4b84fe9ddb132f3d957c1b3e9ba6520cdd4f9c0e13e065fe87578404f52"
+      }
+    }
+  },
+  "default_controls": {
+    "muscle_excitations": 80,
+    "upper_joint_torques_Nm": 26,
+    "device": 0
+  },
+  "published_sha256": {
+    "myoleg_actuators.xml": "43eead1ee89ff34e2901734344f1910ac106f4eb4279e6c1f5da063fe68c5be9",
+    "upper_meshes.xml": "3cb40a6e416746b7a42102733fac36af7dbef3183a990a8c2b8e6c0fb4c0d208",
+    "meshes/r_pelvis.stl": "6eb7bbe904ce85566fc6afcde0935eda11ae12da341965616c7c798c9b2d7ee4",
+    "meshes/l_pelvis.stl": "6998661b30f05288f018ca3e4934ae45560b1fd62f638f339fcf4881aa16c1a4",
+    "meshes/r_femur.stl": "7d6e76a58e964551824169d89ae4b6142617f947bfdbc4ee0a4328040acf9f63",
+    "meshes/r_tibia.stl": "7c016de88550dab6bb33d3060ba7aa42b061ca78c5224b7d92a4c766f25ca15f",
+    "meshes/r_fibula.stl": "2cb0f77671c5421abdec1643aab77b41af2c2b5a8eff49845b098b2393443354",
+    "meshes/r_talus.stl": "96202bdab4836e8fede82d3897b4b1bbc6f1afd6fc77e87b8bb444212df2ae90",
+    "meshes/r_foot.stl": "e95cf6418432ea49488790364588246202b7ce54d6827bef49ac3406733d9f4f",
+    "meshes/r_bofoot.stl": "39dae011e441c0018cba4a00664d4076f0bb8f86f73522567275ececf6f78db5",
+    "meshes/r_patella.stl": "6a08e1e74354c65940bfd00ba343823e65eece2ebf10d9bf66c0429e83588128",
+    "meshes/l_femur.stl": "d72e3bc4c1d0bbf76e189d50cd0594e3275169d1b2bf48370cb07d3d2a1a848d",
+    "meshes/l_tibia.stl": "0b4392cf63f523dba4fa0d9fdd62cf2bf0b464eaeaad320103d33534fc9e5b60",
+    "meshes/l_fibula.stl": "1b31ecc2af2935d3602f977af1787c55551a2179d38a44bb015005698a1e1bae",
+    "meshes/l_talus.stl": "45cff977c3cf0e2da78832366630f662f20526a5c5ad4f753c268a58b10b3a6a",
+    "meshes/l_foot.stl": "4cb976c3d03dc47cbee8786999a572f580044976e149c1bdeffe27666a0e42f7",
+    "meshes/l_bofoot.stl": "e3cc26950da6a22ac921e937740408bba43193f1c422810716435a4dd39a0ad1",
+    "meshes/l_patella.stl": "1cd80b37a1ba01dd6c135273e7e85a14733c9940905aaa72ce001fc164659440"
+  },
+  "control_interface": {
+    "muscles": 80,
+    "upper_direct_torques": 26,
+    "human_policy_dimensions": 106,
+    "default_backups": "absent",
+    "default_installed_device_motors": 0
+  },
+  "validation": {
+    "donor_structure_and_muscles": "validation/donors.json",
+    "whole_body_mirror_and_direct_motor_inputs": "validation/cpu_dynamics.json",
+    "cuda_and_backup_equivalence": "validation/cuda.json",
+    "policy_interface": "validation/engineering.json",
+    "mfg_reference_joint_limits": "validation/reference_ranges.json",
+    "native_walk_smoke": "validation/walking_cpu.json",
+    "cuda_walk_smoke": "validation/walking_cuda.json"
+  }
+}

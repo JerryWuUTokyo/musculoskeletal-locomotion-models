@@ -1,0 +1,35 @@
+--- a/walking.py
++++ b/walking.py
+@@ -196,9 +196,12 @@
+         reward=(.4+2.75*(1.-track)+1.2*track*np.exp(-10*pose)+1.1*track*np.exp(-12*(delta**2).sum(1))+
+                 .6*np.exp(-1.3*((v[:,:3]-rv[:,:3])**2).sum(1))+
+                 .45*track*orientation-.45*np.square(u).mean(1)-4*failed)
+-        assert max(np.abs(d.actuator_force[80:94]).max() for d in self.worlds)==0.
++        self.check_inactive_actuators()
+         return reward.astype('float32'),failed,self.age>=self.horizon
+
++    def check_inactive_actuators(self):
++        assert max(np.abs(d.actuator_force[80:94]).max() for d in self.worlds)==0.
++
+     def close(self):
+         self.pool.shutdown()
+
+@@ -224,3 +227,18 @@
+
+     def critic(self,x):
+         return self.value(x.flatten(1)).squeeze(-1)
++
++
++def make_model_task(model_id, *, model_directory=None, **options):
++    """Select an archived MFG Walk or the official-leg direct-torque walking task."""
++    if model_id == "mfg":
++        return Walk(**options)
++    if model_id != "myoleg_actuators":
++        raise ValueError(f"Unknown walking model {model_id!r}")
++    folder = Path(model_directory or ROOT.parent / "musculoskeletal-locomotion-models/models/myoleg_actuators").resolve()
++    if str(folder) not in sys.path:
++        sys.path.insert(0, str(folder))
++    import walking_task
++    if Path(walking_task.__file__).resolve().parent != folder:
++        raise RuntimeError("Another myoleg_actuators checkout is already imported")
++    return walking_task.make_walking_task(workstation=ROOT, **options)

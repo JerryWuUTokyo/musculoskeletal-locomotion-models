@@ -1,0 +1,58 @@
+--- a/train_warp_recordings.py
++++ b/train_warp_recordings.py
+@@ -26,6 +26,36 @@
+     if str(source) not in sys.path:sys.path.append(str(source))
+     from locomotion.muscle_integrator import install
+     install()
++
++
++def upload_training_model(model, data, count):
++    """Upload the compiled physics, using the locomotion training capacities."""
++    from resource_limits import validate_count
++    count = validate_count(count)
++    return mw.put_model(model), mw.put_data(model, data, nworld=count, nconmax=64, njmax=320)
++
++
++def capture_training_step(gpu_model, batch):
++    """Warm up kernels and capture one ordinary training physics step."""
++    mw.step(gpu_model, batch)
++    wp.synchronize_device()
++    with wp.ScopedCapture() as captured:
++        mw.step(gpu_model, batch)
++    return captured.graph
++
++
++def make_myoleg_actuators_cuda(model, data, *, model_dir, count=1, device="cuda:0"):
++    """Opt-in to the torque-controlled 106-channel model, independent of the MFG actor."""
++    from resource_limits import MAX_WARP_PULSE_WORLDS, require_job_budget, validate_count
++    from importlib.util import spec_from_file_location, module_from_spec
++    from pathlib import Path
++
++    require_job_budget()
++    count = validate_count(count, maximum=MAX_WARP_PULSE_WORLDS)
++    spec = spec_from_file_location("myoleg_actuators_cuda", Path(model_dir) / "cuda_backend.py")
++    module = module_from_spec(spec)
++    spec.loader.exec_module(module)
++    return module.CudaPhysics(model, data, count=count, device=device, workstation=ROOT)
+
+
+ BASE=ROOT_RUN/'paired_reviews/walk_recordings_000320.pt'
+@@ -43,16 +73,11 @@
+         self.batch=None
+         self.contact_rng=np.random.default_rng(np.random.SeedSequence([seed,52]))
+         super().__init__(count,threads,seed,**kwargs)
+-        self.gpu_model=mw.put_model(self.m)
+-        self.batch=mw.put_data(self.m,self.worlds[0],nworld=count,nconmax=64,njmax=320)
++        self.gpu_model, self.batch = upload_training_model(self.m, self.worlds[0], count)
+         self.feet_cache=np.zeros((count,2,7))
+         self.float_clock=np.r_[np.float32(0),np.cumsum(np.full(self.horizon*self.substeps,
+                                  self.m.opt.timestep,dtype=np.float32),dtype=np.float32)]
+-        mw.step(self.gpu_model,self.batch)
+-        wp.synchronize_device()
+-        with wp.ScopedCapture() as captured:
+-            mw.step(self.gpu_model,self.batch)
+-        self.graph=captured.graph
++        self.graph = capture_training_step(self.gpu_model, self.batch)
+         self.upload_reset(np.arange(count))
+
+     def initial_ground_shift(self,clip,zmin):

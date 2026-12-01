@@ -1,0 +1,1808 @@
+{
+  "mujoco": "3.12.0",
+  "xml_sha256": "43eead1ee89ff34e2901734344f1910ac106f4eb4279e6c1f5da063fe68c5be9",
+  "source_mfg_sha256": "155cd3c496170bfddb9487dac6005bffde04afb7f013b7130ee664196dbb7100",
+  "workstation_reference_reader_sha256": "4f3916b36bc60307a486979dac2f5fea3b89e750c3bc7498f47360017be7cc31",
+  "remap_sha256": "a417f7390cab3e530fcbac1e43c955797e9716b508146217e2f594bd5994e35c",
+  "protocol": "All samples of each archived 100 Hz qpos recording, walking.reference then remap_mfg_reference; 40 independent coordinates retained, 14 dependent values projected. No clipping, no policy and no stepping. Native scalar limit count threshold is 1e-10 rad or m. Zero-based frame indices.",
+  "clips": {
+    "Walk_Comfortable_005": {
+      "clip_sha256": "4e5ad912d8e2d05cd6179a028db1305e49f78ce7692c04bffb969f8513c58573",
+      "frames": 3074,
+      "any_frame_count": 1770,
+      "first_to_last_span_s": 30.73,
+      "independent": {
+        "joints": 40,
+        "any_frame_count": 958,
+        "joints_outside": [
+          "knee_angle_l",
+          "pro_sup_l"
+        ],
+        "by_joint": {
+          "hip_flexion_r": {
+            "unit": "deg",
+            "allowed": [
+              -30.000012857270395,
+              120.0002806121996
+            ],
+            "observed": [
+              -23.145236785020973,
+              21.71239120863162
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "hip_adduction_r": {
+            "unit": "deg",
+            "allowed": [
+              -50.00002142878399,
+              30.000012857270395
+            ],
+            "observed": [
+              -11.505407500299444,
+              8.389409198353926
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "hip_rotation_r": {
+            "unit": "deg",
+            "allowed": [
+              -40.000017143027186,
+              40.000017143027186
+            ],
+            "observed": [
+              -3.4504000365197793,
+              9.568012355371382
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_r": {
+            "unit": "deg",
+            "allowed": [
+              0.0,
+              120.0002806121996
+            ],
+            "observed": [
+              0.7713750856698851,
+              63.19215917919324
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "ankle_angle_r": {
+            "unit": "deg",
+            "allowed": [
+              -40.000017143027186,
+              30.000012857270395
+            ],
+            "observed": [
+              -35.78507756288146,
+              3.473401257000032
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "subtalar_angle_r": {
+            "unit": "deg",
+            "allowed": [
+              -20.000008571513593,
+              20.000008571513593
+            ],
+            "observed": [
+              -19.353860473895455,
+              0.459181691260582
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "mtp_angle_r": {
+            "unit": "deg",
+            "allowed": [
+              -30.000012857270395,
+              30.000012857270395
+            ],
+            "observed": [
+              0.0,
+              0.0
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "hip_flexion_l": {
+            "unit": "deg",
+            "allowed": [
+              -30.000012857270395,
+              120.0002806121996
+            ],
+            "observed": [
+              -24.509989337348337,
+              20.928449767617714
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "hip_adduction_l": {
+            "unit": "deg",
+            "allowed": [
+              -50.00002142878399,
+              30.000012857270395
+            ],
+            "observed": [
+              -9.091858615209347,
+              8.467454931455194
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "hip_rotation_l": {
+            "unit": "deg",
+            "allowed": [
+              -40.000017143027186,
+              40.000017143027186
+            ],
+            "observed": [
+              2.9449438521444455,
+              9.702957275067579
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_l": {
+            "unit": "deg",
+            "allowed": [
+              0.0,
+              120.0002806121996
+            ],
+            "observed": [
+              -2.1295487223720135,
+              61.44178670623973
+            ],
+            "frames_below": 377,
+            "frames_above": 0,
+            "frames_out_of_range": 377,
+            "max_excess": 2.1295487223720135,
+            "max_frame_zero_based": 40
+          },
+          "ankle_angle_l": {
+            "unit": "deg",
+            "allowed": [
+              -40.000017143027186,
+              30.000012857270395
+            ],
+            "observed": [
+              -25.745722118848857,
+              6.773647286666843
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "subtalar_angle_l": {
+            "unit": "deg",
+            "allowed": [
+              -20.000008571513593,
+              20.000008571513593
+            ],
+            "observed": [
+              -12.838610147090877,
+              7.699613137913359
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "mtp_angle_l": {
+            "unit": "deg",
+            "allowed": [
+              -30.000012857270395,
+              30.000012857270395
+            ],
+            "observed": [
+              0.0,
+              0.0
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "lumbar_extension": {
+            "unit": "deg",
+            "allowed": [
+              -60.00002571454079,
+              60.00002571454079
+            ],
+            "observed": [
+              -4.398993218486357,
+              -3.0205051815887862
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "lumbar_bending": {
+            "unit": "deg",
+            "allowed": [
+              -60.00002571454079,
+              60.00002571454079
+            ],
+            "observed": [
+              -5.192448198286373,
+              4.906439334394984
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "lumbar_rotation": {
+            "unit": "deg",
+            "allowed": [
+              -29.79380534680281,
+              29.79380534680281
+            ],
+            "observed": [
+              -3.3167739697371137,
+              0.7421504952273141
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "thorax_extension": {
+            "unit": "deg",
+            "allowed": [
+              -25.783100780887047,
+              20.626480624709636
+            ],
+            "observed": [
+              -4.398993218486357,
+              -3.0205051815887862
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "thorax_bending": {
+            "unit": "deg",
+            "allowed": [
+              -29.79380534680281,
+              29.79380534680281
+            ],
+            "observed": [
+              -5.192448198286373,
+              4.906439334394984
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "thorax_rotation": {
+            "unit": "deg",
+            "allowed": [
+              -46.9825392007275,
+              46.9825392007275
+            ],
+            "observed": [
+              -3.3167739697371137,
+              0.7421504952273141
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "arm_flex_r": {
+            "unit": "deg",
+            "allowed": [
+              -90.00021045914971,
+              90.00021045914971
+            ],
+            "observed": [
+              -16.237356322832596,
+              2.7554496140646316
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "arm_add_r": {
+            "unit": "deg",
+            "allowed": [
+              -120.0002806121996,
+              30.000012857270395
+            ],
+            "observed": [
+              -6.049291679336475,
+              -0.33693178856935574
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "arm_rot_r": {
+            "unit": "deg",
+            "allowed": [
+              -90.00021045914971,
+              90.00021045914971
+            ],
+            "observed": [
+              -28.319426078328338,
+              0.6230909406790659
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "elbow_flex_r": {
+            "unit": "deg",
+            "allowed": [
+              0.0,
+              150.00000699057244
+            ],
+            "observed": [
+              24.321234853072706,
+              78.37524792282336
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "pro_sup_r": {
+            "unit": "deg",
+            "allowed": [
+              0.0,
+              150.00000699057244
+            ],
+            "observed": [
+              82.16506454156178,
+              114.50231378690985
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "wrist_flex_r": {
+            "unit": "deg",
+            "allowed": [
+              -69.99997270451807,
+              69.99997270451807
+            ],
+            "observed": [
+              -24.867540540768104,
+              0.8901934054559709
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "wrist_dev_r": {
+            "unit": "deg",
+            "allowed": [
+              -24.999982066502238,
+              34.999986352259036
+            ],
+            "observed": [
+              -5.636750774935654,
+              13.829339966602681
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "arm_flex_l": {
+            "unit": "deg",
+            "allowed": [
+              -90.00021045914971,
+              90.00021045914971
+            ],
+            "observed": [
+              -9.155608703169731,
+              20.031759294995528
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "arm_add_l": {
+            "unit": "deg",
+            "allowed": [
+              -120.0002806121996,
+              30.000012857270395
+            ],
+            "observed": [
+              -2.140831962747233,
+              3.724915637398105
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "arm_rot_l": {
+            "unit": "deg",
+            "allowed": [
+              -90.00021045914971,
+              90.00021045914971
+            ],
+            "observed": [
+              -37.0334624209658,
+              0.5360882501201194
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "elbow_flex_l": {
+            "unit": "deg",
+            "allowed": [
+              0.0,
+              150.00000699057244
+            ],
+            "observed": [
+              17.50469719927835,
+              43.0601891157439
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "pro_sup_l": {
+            "unit": "deg",
+            "allowed": [
+              0.0,
+              150.00000699057244
+            ],
+            "observed": [
+              118.93500951064736,
+              154.88345283779296
+            ],
+            "frames_below": 0,
+            "frames_above": 581,
+            "frames_out_of_range": 581,
+            "max_excess": 4.883445847220519,
+            "max_frame_zero_based": 113
+          },
+          "wrist_flex_l": {
+            "unit": "deg",
+            "allowed": [
+              -69.99997270451807,
+              69.99997270451807
+            ],
+            "observed": [
+              -15.983708584123132,
+              12.995907985739285
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "wrist_dev_l": {
+            "unit": "deg",
+            "allowed": [
+              -24.999982066502238,
+              34.999986352259036
+            ],
+            "observed": [
+              -17.28373566413271,
+              5.199458837869475
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "neck_flex": {
+            "unit": "deg",
+            "allowed": [
+              -34.37746770784939,
+              34.37746770784939
+            ],
+            "observed": [
+              -12.09471815952114,
+              -9.248643839145705
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "neck_add": {
+            "unit": "deg",
+            "allowed": [
+              -34.37746770784939,
+              34.37746770784939
+            ],
+            "observed": [
+              -6.696675220591033,
+              0.7254574846570364
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "neck_rot": {
+            "unit": "deg",
+            "allowed": [
+              -34.37746770784939,
+              34.37746770784939
+            ],
+            "observed": [
+              -3.1043500520016023,
+              1.4435969063986327
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "head_flex": {
+            "unit": "deg",
+            "allowed": [
+              -62.452399669259734,
+              62.452399669259734
+            ],
+            "observed": [
+              20.318417227514495,
+              24.33158923418649
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "head_add": {
+            "unit": "deg",
+            "allowed": [
+              -57.86873730821315,
+              57.86873730821315
+            ],
+            "observed": [
+              -1.3191642085618807,
+              4.289302343528271
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "head_rot": {
+            "unit": "deg",
+            "allowed": [
+              -82.50592249883854,
+              82.50592249883854
+            ],
+            "observed": [
+              -2.645654974204816,
+              3.1081842767512904
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          }
+        }
+      },
+      "dependent": {
+        "joints": 14,
+        "any_frame_count": 1280,
+        "joints_outside": [
+          "knee_angle_rotation2_r",
+          "knee_angle_beta_translation2_r",
+          "knee_angle_beta_rotation1_r",
+          "knee_angle_translation2_l",
+          "knee_angle_translation1_l",
+          "knee_angle_rotation2_l",
+          "knee_angle_beta_translation2_l",
+          "knee_angle_beta_translation1_l",
+          "knee_angle_beta_rotation1_l"
+        ],
+        "by_joint": {
+          "knee_angle_translation2_r": {
+            "unit": "mm",
+            "allowed": [
+              7.692539999999999e-08,
+              6.792000000000001
+            ],
+            "observed": [
+              0.07893111811606852,
+              4.954126645737491
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_translation1_r": {
+            "unit": "mm",
+            "allowed": [
+              9.53733e-05,
+              1.5988300000000002
+            ],
+            "observed": [
+              0.0418014130748889,
+              1.397571566996403
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_rotation2_r": {
+            "unit": "deg",
+            "allowed": [
+              -0.09615435013664989,
+              1.921436884283021
+            ],
+            "observed": [
+              0.0606702936388912,
+              1.9356019305255285
+            ],
+            "frames_below": 0,
+            "frames_above": 174,
+            "frames_out_of_range": 174,
+            "max_excess": 0.01416504624250761,
+            "max_frame_zero_based": 15
+          },
+          "knee_angle_rotation3_r": {
+            "unit": "deg",
+            "allowed": [
+              -15.05664330668388,
+              15.05664330668388
+            ],
+            "observed": [
+              0.28326642781610445,
+              13.471966485005394
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_beta_translation2_r": {
+            "unit": "mm",
+            "allowed": [
+              -40.8267,
+              -10.828100000000001
+            ],
+            "observed": [
+              -40.866162311292975,
+              -11.48317672248991
+            ],
+            "frames_below": 261,
+            "frames_above": 0,
+            "frames_out_of_range": 261,
+            "max_excess": 0.03946231129297456,
+            "max_frame_zero_based": 23
+          },
+          "knee_angle_beta_translation1_r": {
+            "unit": "mm",
+            "allowed": [
+              -22.7731,
+              52.4192
+            ],
+            "observed": [
+              11.028354288581482,
+              52.210861817667165
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_beta_rotation1_r": {
+            "unit": "deg",
+            "allowed": [
+              -102.69752815704389,
+              0.6019494595644429
+            ],
+            "observed": [
+              -46.24692627815102,
+              0.6074781510749855
+            ],
+            "frames_below": 0,
+            "frames_above": 87,
+            "frames_out_of_range": 87,
+            "max_excess": 0.00552869151054259,
+            "max_frame_zero_based": 54
+          },
+          "knee_angle_translation2_l": {
+            "unit": "mm",
+            "allowed": [
+              7.692539999999999e-08,
+              6.792000000000001
+            ],
+            "observed": [
+              -0.220270097177445,
+              4.858169546777443
+            ],
+            "frames_below": 377,
+            "frames_above": 0,
+            "frames_out_of_range": 377,
+            "max_excess": 0.220270174102845,
+            "max_frame_zero_based": 40
+          },
+          "knee_angle_translation1_l": {
+            "unit": "mm",
+            "allowed": [
+              9.53733e-05,
+              1.5988300000000002
+            ],
+            "observed": [
+              -0.11941159218693241,
+              1.3943903956399744
+            ],
+            "frames_below": 377,
+            "frames_above": 0,
+            "frames_out_of_range": 377,
+            "max_excess": 0.1195069654869324,
+            "max_frame_zero_based": 40
+          },
+          "knee_angle_rotation2_l": {
+            "unit": "deg",
+            "allowed": [
+              -0.09615435013664989,
+              1.921436884283021
+            ],
+            "observed": [
+              -0.1709726887320752,
+              1.9355503360198696
+            ],
+            "frames_below": 232,
+            "frames_above": 174,
+            "frames_out_of_range": 406,
+            "max_excess": 0.07481833859542529,
+            "max_frame_zero_based": 40
+          },
+          "knee_angle_rotation3_l": {
+            "unit": "deg",
+            "allowed": [
+              -15.05664330668388,
+              15.05664330668388
+            ],
+            "observed": [
+              -0.800353761661939,
+              13.314169798730251
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_beta_translation2_l": {
+            "unit": "mm",
+            "allowed": [
+              -40.8267,
+              -10.828100000000001
+            ],
+            "observed": [
+              -40.861958717628234,
+              -9.002755950089274
+            ],
+            "frames_below": 174,
+            "frames_above": 377,
+            "frames_out_of_range": 551,
+            "max_excess": 1.825344049910726,
+            "max_frame_zero_based": 40
+          },
+          "knee_angle_beta_translation1_l": {
+            "unit": "mm",
+            "allowed": [
+              -22.7731,
+              52.4192
+            ],
+            "observed": [
+              12.442034016291807,
+              52.92968588406694
+            ],
+            "frames_below": 0,
+            "frames_above": 377,
+            "frames_out_of_range": 377,
+            "max_excess": 0.5104858840669426,
+            "max_frame_zero_based": 40
+          },
+          "knee_angle_beta_rotation1_l": {
+            "unit": "deg",
+            "allowed": [
+              -102.69752815704389,
+              0.6019494595644429
+            ],
+            "observed": [
+              -44.48170326706417,
+              0.6085321155993413
+            ],
+            "frames_below": 0,
+            "frames_above": 120,
+            "frames_out_of_range": 120,
+            "max_excess": 0.0065826560348983655,
+            "max_frame_zero_based": 1
+          }
+        }
+      },
+      "max_native_equality_residual": {
+        "angle_rad": 3.3306690738754696e-16,
+        "distance_m": 1.3877787807814457e-17,
+        "angular_speed_rad_s": 2.6645352591003757e-15,
+        "linear_speed_m_s": 5.551115123125783e-17
+      }
+    },
+    "Run_Comfortable_099": {
+      "clip_sha256": "587913b8759236b5777fac7b8fb12f6b5139b7964a35027a889b5eb445fd613e",
+      "frames": 3003,
+      "any_frame_count": 546,
+      "first_to_last_span_s": 30.02,
+      "independent": {
+        "joints": 40,
+        "any_frame_count": 0,
+        "joints_outside": [],
+        "by_joint": {
+          "hip_flexion_r": {
+            "unit": "deg",
+            "allowed": [
+              -30.000012857270395,
+              120.0002806121996
+            ],
+            "observed": [
+              -15.434224547916745,
+              18.575122425366462
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "hip_adduction_r": {
+            "unit": "deg",
+            "allowed": [
+              -50.00002142878399,
+              30.000012857270395
+            ],
+            "observed": [
+              -8.70287476354718,
+              14.886386623947093
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "hip_rotation_r": {
+            "unit": "deg",
+            "allowed": [
+              -40.000017143027186,
+              40.000017143027186
+            ],
+            "observed": [
+              -3.272766528212236,
+              9.806076418822705
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_r": {
+            "unit": "deg",
+            "allowed": [
+              0.0,
+              120.0002806121996
+            ],
+            "observed": [
+              5.406380797804808,
+              69.70417997314608
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "ankle_angle_r": {
+            "unit": "deg",
+            "allowed": [
+              -40.000017143027186,
+              30.000012857270395
+            ],
+            "observed": [
+              -27.58034850540705,
+              18.086045985907084
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "subtalar_angle_r": {
+            "unit": "deg",
+            "allowed": [
+              -20.000008571513593,
+              20.000008571513593
+            ],
+            "observed": [
+              -15.816910109872545,
+              -3.1769467301370358
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "mtp_angle_r": {
+            "unit": "deg",
+            "allowed": [
+              -30.000012857270395,
+              30.000012857270395
+            ],
+            "observed": [
+              0.0,
+              0.0
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "hip_flexion_l": {
+            "unit": "deg",
+            "allowed": [
+              -30.000012857270395,
+              120.0002806121996
+            ],
+            "observed": [
+              -18.482700534263657,
+              22.58045615013046
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "hip_adduction_l": {
+            "unit": "deg",
+            "allowed": [
+              -50.00002142878399,
+              30.000012857270395
+            ],
+            "observed": [
+              -14.316016696171639,
+              9.914864966820431
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "hip_rotation_l": {
+            "unit": "deg",
+            "allowed": [
+              -40.000017143027186,
+              40.000017143027186
+            ],
+            "observed": [
+              -2.4134945130435517,
+              8.126243896457026
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_l": {
+            "unit": "deg",
+            "allowed": [
+              0.0,
+              120.0002806121996
+            ],
+            "observed": [
+              8.693867669659019,
+              78.86357145555093
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "ankle_angle_l": {
+            "unit": "deg",
+            "allowed": [
+              -40.000017143027186,
+              30.000012857270395
+            ],
+            "observed": [
+              -27.111258789604438,
+              18.4514825854156
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "subtalar_angle_l": {
+            "unit": "deg",
+            "allowed": [
+              -20.000008571513593,
+              20.000008571513593
+            ],
+            "observed": [
+              -14.168395295635381,
+              -1.5150862809926688
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "mtp_angle_l": {
+            "unit": "deg",
+            "allowed": [
+              -30.000012857270395,
+              30.000012857270395
+            ],
+            "observed": [
+              0.0,
+              0.0
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "lumbar_extension": {
+            "unit": "deg",
+            "allowed": [
+              -60.00002571454079,
+              60.00002571454079
+            ],
+            "observed": [
+              -10.246132887441426,
+              -4.663832151858007
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "lumbar_bending": {
+            "unit": "deg",
+            "allowed": [
+              -60.00002571454079,
+              60.00002571454079
+            ],
+            "observed": [
+              -5.8620615803532665,
+              6.442048717239572
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "lumbar_rotation": {
+            "unit": "deg",
+            "allowed": [
+              -29.79380534680281,
+              29.79380534680281
+            ],
+            "observed": [
+              -3.835197374017248,
+              7.949877969150705
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "thorax_extension": {
+            "unit": "deg",
+            "allowed": [
+              -25.783100780887047,
+              20.626480624709636
+            ],
+            "observed": [
+              -10.246132887441426,
+              -4.663832151858007
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "thorax_bending": {
+            "unit": "deg",
+            "allowed": [
+              -29.79380534680281,
+              29.79380534680281
+            ],
+            "observed": [
+              -5.8620615803532665,
+              6.442048717239572
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "thorax_rotation": {
+            "unit": "deg",
+            "allowed": [
+              -46.9825392007275,
+              46.9825392007275
+            ],
+            "observed": [
+              -3.835197374017248,
+              7.949877969150705
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "arm_flex_r": {
+            "unit": "deg",
+            "allowed": [
+              -90.00021045914971,
+              90.00021045914971
+            ],
+            "observed": [
+              -36.79923207283547,
+              7.269068127688284
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "arm_add_r": {
+            "unit": "deg",
+            "allowed": [
+              -120.0002806121996,
+              30.000012857270395
+            ],
+            "observed": [
+              -6.0049674204862065,
+              3.583769538180357
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "arm_rot_r": {
+            "unit": "deg",
+            "allowed": [
+              -90.00021045914971,
+              90.00021045914971
+            ],
+            "observed": [
+              -5.02759595830754,
+              16.465192833202522
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "elbow_flex_r": {
+            "unit": "deg",
+            "allowed": [
+              0.0,
+              150.00000699057244
+            ],
+            "observed": [
+              98.54572645767563,
+              117.03030093538518
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "pro_sup_r": {
+            "unit": "deg",
+            "allowed": [
+              0.0,
+              150.00000699057244
+            ],
+            "observed": [
+              90.76116375771458,
+              100.00070642629346
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "wrist_flex_r": {
+            "unit": "deg",
+            "allowed": [
+              -69.99997270451807,
+              69.99997270451807
+            ],
+            "observed": [
+              -6.616656420781676,
+              1.9098095346899582
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "wrist_dev_r": {
+            "unit": "deg",
+            "allowed": [
+              -24.999982066502238,
+              34.999986352259036
+            ],
+            "observed": [
+              -24.99998206650211,
+              -24.999982066502085
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "arm_flex_l": {
+            "unit": "deg",
+            "allowed": [
+              -90.00021045914971,
+              90.00021045914971
+            ],
+            "observed": [
+              -35.48280110188397,
+              20.041998922234836
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "arm_add_l": {
+            "unit": "deg",
+            "allowed": [
+              -120.0002806121996,
+              30.000012857270395
+            ],
+            "observed": [
+              -6.704036138754304,
+              11.249767770123002
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "arm_rot_l": {
+            "unit": "deg",
+            "allowed": [
+              -90.00021045914971,
+              90.00021045914971
+            ],
+            "observed": [
+              -1.2128705974174405,
+              22.92972112094338
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "elbow_flex_l": {
+            "unit": "deg",
+            "allowed": [
+              0.0,
+              150.00000699057244
+            ],
+            "observed": [
+              111.5548168153865,
+              130.37089911488815
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "pro_sup_l": {
+            "unit": "deg",
+            "allowed": [
+              0.0,
+              150.00000699057244
+            ],
+            "observed": [
+              92.7325303052922,
+              110.97533098491301
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "wrist_flex_l": {
+            "unit": "deg",
+            "allowed": [
+              -69.99997270451807,
+              69.99997270451807
+            ],
+            "observed": [
+              -23.581960106399038,
+              -12.4710839693891
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "wrist_dev_l": {
+            "unit": "deg",
+            "allowed": [
+              -24.999982066502238,
+              34.999986352259036
+            ],
+            "observed": [
+              1.5342789099117429,
+              6.583618574515768
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "neck_flex": {
+            "unit": "deg",
+            "allowed": [
+              -34.37746770784939,
+              34.37746770784939
+            ],
+            "observed": [
+              -1.2915439815351955,
+              3.444652247340959
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "neck_add": {
+            "unit": "deg",
+            "allowed": [
+              -34.37746770784939,
+              34.37746770784939
+            ],
+            "observed": [
+              -1.5026320709820635,
+              6.881934868948619
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "neck_rot": {
+            "unit": "deg",
+            "allowed": [
+              -34.37746770784939,
+              34.37746770784939
+            ],
+            "observed": [
+              -4.613905802018717,
+              3.7137330794059498
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "head_flex": {
+            "unit": "deg",
+            "allowed": [
+              -62.452399669259734,
+              62.452399669259734
+            ],
+            "observed": [
+              35.82127280845419,
+              43.52536291047228
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "head_add": {
+            "unit": "deg",
+            "allowed": [
+              -57.86873730821315,
+              57.86873730821315
+            ],
+            "observed": [
+              -16.400958399386344,
+              -5.053335987284623
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "head_rot": {
+            "unit": "deg",
+            "allowed": [
+              -82.50592249883854,
+              82.50592249883854
+            ],
+            "observed": [
+              -8.602737292558357,
+              1.6122872732975781
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          }
+        }
+      },
+      "dependent": {
+        "joints": 14,
+        "any_frame_count": 546,
+        "joints_outside": [
+          "knee_angle_rotation2_r",
+          "knee_angle_beta_translation2_r",
+          "knee_angle_rotation2_l",
+          "knee_angle_beta_translation2_l"
+        ],
+        "by_joint": {
+          "knee_angle_translation2_r": {
+            "unit": "mm",
+            "allowed": [
+              7.692539999999999e-08,
+              6.792000000000001
+            ],
+            "observed": [
+              0.543617397033264,
+              5.29046553122534
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_translation1_r": {
+            "unit": "mm",
+            "allowed": [
+              9.53733e-05,
+              1.5988300000000002
+            ],
+            "observed": [
+              0.27524718301943446,
+              1.4028678885043686
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_rotation2_r": {
+            "unit": "deg",
+            "allowed": [
+              -0.09615435013664989,
+              1.921436884283021
+            ],
+            "observed": [
+              0.40972213159861753,
+              1.935406134164994
+            ],
+            "frames_below": 0,
+            "frames_above": 156,
+            "frames_out_of_range": 156,
+            "max_excess": 0.01396924988197295,
+            "max_frame_zero_based": 25
+          },
+          "knee_angle_rotation3_r": {
+            "unit": "deg",
+            "allowed": [
+              -15.05664330668388,
+              15.05664330668388
+            ],
+            "observed": [
+              1.912406489357668,
+              13.980030760037236
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_beta_translation2_r": {
+            "unit": "mm",
+            "allowed": [
+              -40.8267,
+              -10.828100000000001
+            ],
+            "observed": [
+              -40.858387603046275,
+              -15.338003266798996
+            ],
+            "frames_below": 156,
+            "frames_above": 0,
+            "frames_out_of_range": 156,
+            "max_excess": 0.031687603046275103,
+            "max_frame_zero_based": 10
+          },
+          "knee_angle_beta_translation1_r": {
+            "unit": "mm",
+            "allowed": [
+              -22.7731,
+              52.4192
+            ],
+            "observed": [
+              5.841800153663444,
+              50.70998724427727
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_beta_rotation1_r": {
+            "unit": "deg",
+            "allowed": [
+              -102.69752815704389,
+              0.6019494595644429
+            ],
+            "observed": [
+              -52.76565167814123,
+              0.09808739465846221
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_translation2_l": {
+            "unit": "mm",
+            "allowed": [
+              7.692539999999999e-08,
+              6.792000000000001
+            ],
+            "observed": [
+              0.8632353460985756,
+              5.708436062891331
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_translation1_l": {
+            "unit": "mm",
+            "allowed": [
+              9.53733e-05,
+              1.5988300000000002
+            ],
+            "observed": [
+              0.42366922636963983,
+              1.4029759884941888
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_rotation2_l": {
+            "unit": "deg",
+            "allowed": [
+              -0.09615435013664989,
+              1.921436884283021
+            ],
+            "observed": [
+              0.6396331054017435,
+              1.9353638584941224
+            ],
+            "frames_below": 0,
+            "frames_above": 156,
+            "frames_out_of_range": 156,
+            "max_excess": 0.013926974211101397,
+            "max_frame_zero_based": 43
+          },
+          "knee_angle_rotation3_l": {
+            "unit": "deg",
+            "allowed": [
+              -15.05664330668388,
+              15.05664330668388
+            ],
+            "observed": [
+              2.993841464129325,
+              14.503064824982399
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_beta_translation2_l": {
+            "unit": "mm",
+            "allowed": [
+              -40.8267,
+              -10.828100000000001
+            ],
+            "observed": [
+              -40.864612637567994,
+              -17.972797075468637
+            ],
+            "frames_below": 78,
+            "frames_above": 0,
+            "frames_out_of_range": 78,
+            "max_excess": 0.03791263756799251,
+            "max_frame_zero_based": 47
+          },
+          "knee_angle_beta_translation1_l": {
+            "unit": "mm",
+            "allowed": [
+              -22.7731,
+              52.4192
+            ],
+            "observed": [
+              -1.1373163004106124,
+              49.40241617004459
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          },
+          "knee_angle_beta_rotation1_l": {
+            "unit": "deg",
+            "allowed": [
+              -102.69752815704389,
+              0.6019494595644429
+            ],
+            "observed": [
+              -61.76163956081725,
+              -0.7802488171350517
+            ],
+            "frames_below": 0,
+            "frames_above": 0,
+            "frames_out_of_range": 0,
+            "max_excess": 0.0,
+            "max_frame_zero_based": null
+          }
+        }
+      },
+      "max_native_equality_residual": {
+        "angle_rad": 4.440892098500626e-16,
+        "distance_m": 1.3877787807814457e-17,
+        "angular_speed_rad_s": 2.6645352591003757e-15,
+        "linear_speed_m_s": 6.938893903907228e-17
+      }
+    }
+  }
+}
