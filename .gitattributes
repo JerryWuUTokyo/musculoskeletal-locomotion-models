@@ -1,0 +1,2 @@
+# Pinned MJCFs retain upstream bytes for hash verification across platforms.
+models/*/mjcf/*.xml -text
